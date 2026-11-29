@@ -1,5 +1,17 @@
 [
   {
+    "id": "GND_5e0b92e1",
+    "title": "Bir saatte 6 yer kundakladı",
+    "source": "Habertürk",
+    "time": "29/11/2026 03:26",
+    "link": "https://www.haberturk.com/gundem/bir-saatte-6-yer-kundakladi-3930928",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Nevşehir'de kimliği belirlenemeyen kişi yada kişiler 350 Evler Mahallesi'nde bulunan 6 evin kömürlük kısımlarını ateşe vererek kaçtı.",
+    "image": "https://im.haberturk.com/l/2026/11/29/ver1795911125/3930928/jpg/1920x1080",
+    "keyword": ""
+  },
+  {
     "id": "SOC_34aefd43",
     "title": "🗣️ İnsan lezzeti: 100 yaygın meyve, fındık ve sebzelerin faydaları ve zararları",
     "source": "YouTube",
@@ -4786,17 +4798,5 @@
     "summary": "Trabzonspor’un Mısırlı yıldızı Mohamed Salah, Süper Lig’de geride kalan 12 haftada 3 sarı kart gördü. Sabah Spor’un paylaştığı verilere göre yıldız futbolcu, kariyerinde bir lig sezonunda gördüğü en yüksek sarı kart sayısına henüz 12. haftada ulaştı.",
     "image": null,
     "keyword": "TRABZON"
-  },
-  {
-    "id": "GND_c553463f",
-    "title": "10 kişilik B.Münih, Hamburg'a takıldı!",
-    "source": "Habertürk",
-    "time": "28/11/2026 21:06",
-    "link": "https://www.haberturk.com/spor/hamburg-bayern-munih-mac-sonucu-iste-hamburg-bayern-munih-maci-ozeti-almanya-bundesliga-ligi-3930894",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Almanya Bundesliga'nın 11. haftasında Bayern Münih, deplasmanda Hamburg'la 0-0 berabere kaldı. Joshua Kimmich'in gördüğü kırmızı kartla 10 kişi kalan ve ligde üst üste 2. beraberliğini alan Bayern Münih, haftayı 23 puanla tamamladı. Hamburg ise puanını 13'e çıkardı.",
-    "image": "https://im.haberturk.com/l/2026/11/28/ver1795887272/3930894/jpg/1920x1080",
-    "keyword": ""
   }
 ]
