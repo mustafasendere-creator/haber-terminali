@@ -1,5 +1,77 @@
 [
   {
+    "id": "GND_ac748206",
+    "title": "İzmir'de deprem!",
+    "source": "Habertürk",
+    "time": "14/12/2026 06:38",
+    "link": "https://www.haberturk.com/bilgi/foto/izmir-de-deprem-14-aralik-2026-kandilli-ve-afad-son-depremler-listesi-ile-az-once-deprem-mi-oldu-nerede-ve-kac-buyuklugunde-3934724",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "14 Aralık 2026 AFAD son depremler listesi, gece saatlerinden itibaren sarsıntı hisseden vatandaşlar tarafından takip ediliyor. Türkiye'de az önce deprem olup olmadığı, depremin merkez üssü, büyüklüğü ve derinliği araştırılıyor. Kandilli Rasathanesi verilerine göre 14 Aralık Pazartesi günü gece saatlerinde İzmir Aliağa’da deprem meydana geldi. Peki, bugün deprem mi oldu, hangi illerde sarsıntı yaşandı? İşte, 14 Aralık 2026 son dakika deprem haberleri…",
+    "image": "https://im.haberturk.com/l/2026/12/14/ver1797218258/3934724/jpg/1920x1080",
+    "keyword": ""
+  },
+  {
+    "id": "GND_6c32dc50",
+    "title": "Altın fiyatlarında dalgalı seyir!",
+    "source": "Habertürk",
+    "time": "14/12/2026 06:38",
+    "link": "https://www.haberturk.com/bilgi/foto/altin-fiyatlarinda-dalgali-seyir-canli-altin-fiyatlari-ile-14-aralik-2026-bugun-ceyrek-ve-gram-altin-fiyati-ne-kadar-kac-tl-3934725",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Canlı altın fiyatları, yeni haftanın ilk gününde yatırımcılar tarafından takip ediliyor. Altın fiyatlarındaki dalgalı seyir devam ederken bugün gram altın 6 bin 180 TL, çeyrek altın ise 10 bin 110 TL seviyesinden işlem görüyor. Peki, bugün yarım altın, tam altın ve Cumhuriyet altını ne kadar oldu? İşte, 14 Aralık 2026 güncel altın fiyatları ve piyasadaki son durum...",
+    "image": "https://im.haberturk.com/l/2026/12/14/ver1797218750/3934725/jpg/1920x1080",
+    "keyword": ""
+  },
+  {
+    "id": "GND_b41db3e7",
+    "title": "Cumhurbaşkanı Erdoğan G20 Zirvesi için ABD'de! Erdoğan-Trump görüşmesi bugün",
+    "source": "Haber Global",
+    "time": "14/12/2026 06:37",
+    "link": "https://haberglobal.com/dunya/cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-erdogan-trump-gorusmesi-bugun-557964",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Amerika Birleşik Devletleri'nin (ABD) ev sahipliğinde bu yıl 21'incisi gerçekleştirilecek G20 Liderler Zirvesi'ne katılmak üzere Miami'ye geldi. Cumhurbaşkanı Erdoğan'ın bugün TSİ 22.15'de ABD Başkanı Donald Trump ile görüşeceği bildirildi.",
+    "image": "https://i.haberglobal.com/storage/files/images/2026/12/14/cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-erdogan-trump-gorusmesi-bugun-pn6x.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_2197cf53",
+    "title": "Samsun'da otomobil 30 metrelik uçurumdan yuvarlandı: 1 ölü, 5 yaralı",
+    "source": "TRT Haber",
+    "time": "14/12/2026 06:37",
+    "link": "https://www.trthaber.com/haber/turkiye/samsunda-otomobil-30-metrelik-ucurumdan-yuvarlandi-1-olu-5-yarali-966444.html",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Samsun'un Vezirköprü ilçesinde kontrolden çıkan bir araç dere yatağına devrildi. Yaşanan kazada otomobildeki 1 kişi hayatını kaybetti, 5 kişi yaralandı.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_8ff4ea16",
+    "title": "Siber Güvenlik Başkanlığı 255 personel alacak",
+    "source": "TRT Haber",
+    "time": "14/12/2026 06:37",
+    "link": "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığınca çeşitli pozisyonlarda 255 personel istihdam edilecek. Bugün başlayan başvuru süreci 25 Aralık'a kadar devam edecek.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_f0ebdd73",
+    "title": "Başkan Erdoğan'dan Miami'de sürpriz görüşme! S-400'ler Endonezya'ya mı gidiyor?",
+    "source": "A Haber",
+    "time": "14/12/2026 06:37",
+    "link": "https://www.ahaber.com.tr/gundem/2026/12/14/baskan-erdogandan-miamide-surpriz-gorusme-s-400ler-endonezyaya-mi-gidiyor",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "G20 Liderler Zirvesi için Miami'de bulunan Başkan Recep Tayyip Erdoğan'ın Endonezya Cumhurbaşkanı Prabowo Subianto ile yaptığı sürpriz görüşme diplomasi kulislerini hareketlendirdi. A Haber Muhabiri... Devamı için tıklayınız",
+    "image": "https://iaahbr.tmgrup.com.tr/cb17db/0/0/0/0/2048/1514?u=https://iahbr.tmgrup.com.tr/2026/12/14/g20-oncesi-carpici-kulis-bilgileri-a-haberde-endonezya-ile-s-400-anlasmasi-tamam-1797218568298.png",
+    "keyword": ""
+  },
+  {
     "id": "GND_a883726a",
     "title": "Protein-maxxing çılgınlığının hikayesi",
     "source": "OdaTV",
@@ -4726,77 +4798,5 @@
     "summary": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA), Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen patlamadan etkilenenlerin acil ihtiyaçlarının karşılanması için destek sağladı.",
     "image": null,
     "keyword": ""
-  },
-  {
-    "id": "GND_1857c19c",
-    "title": "Camide dans, İstiklal Marşı'na saygısızlık! Valilik harekete geçti: 4 öğrenci yakalandı, 1 kişi aranıyor",
-    "source": "A Haber",
-    "time": "13/12/2026 22:57",
-    "link": "https://www.ahaber.com.tr/gundem/2026/12/13/camide-dans-istiklal-marsina-saygisizlik-valilik-harekete-gecti",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "İstanbul'da sosyal medyada yayılan camide dans, İstiklal Marşı okunurken saygısız hareketler ve öğrenciye yönelik zorbalık görüntüleri üzerine Valilik harekete geçti. Yapılan incelemelerde... Devamı için tıklayınız",
-    "image": "https://iaahbr.tmgrup.com.tr/21864d/1200/1200/220/0/895/675?u=https://iahbr.tmgrup.com.tr/2026/12/13/istanbulda-skandal-goruntuler-valilik-harekete-gecti-4-ogrenci-yakalandi-1-kisi-araniyor-1797188656885.jpeg",
-    "keyword": ""
-  },
-  {
-    "id": "YRL_40c543bf",
-    "title": "Fırat Aydınus'tan Fenerbahçe'nin Penaltı Pozisyona Yorum: \"VAR'ın Karışacağı Bir Pozisyon Değil\"",
-    "source": "Günebakış",
-    "time": "13/12/2026 22:57",
-    "link": "https://www.gunebakis.com.tr/firat-aydinustan-fenerbahcenin-penalti-pozisyona-yorum-varin-karisacagi-bir-pozisyon-degil/29329679",
-    "type": "YRL",
-    "prefix": "🌊",
-    "summary": "Süper Lig'in eski hakemlerinden Fırat Aydınus, Fenerbahçe - Trabzonspor derbisindeki penaltı kararını değerlendirdi. Pozisyonun VAR müdahalesi gerektirmediğini belirten Aydınus, temasın Greenwood'un şutunun doğal ivmesiyle oluştuğunu söyleyerek orta hakemin kararına saygı duyduğunu ifade etti.",
-    "image": "https://static.daktilo.com/sites/1262/uploads/2026/12/13/large/firat-aydinustan-fenerbahce-penaltisi-yorumu-1797189731.webp",
-    "keyword": ""
-  },
-  {
-    "id": "TKP_3a6c4a80",
-    "title": "Trabzonspor'dan Kadıköy'deki taraftarlarına teşekkür - Habertürk",
-    "source": "Google Haberler",
-    "time": "13/12/2026 22:57",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbmxZRF9haU1PSTQwdlpZbFBQdEJBRXNwS1RjQk5iazhnRWJmZHhKN1JXX0FSb2FXZ0xRR3N0T1hPVEgxRUNzLV9qd3h4ZWE0YkRvMEtSQWhGWGF2YVlqNk5QYk90RTdMX2N0cE5vUFFBTkxkdUVFQ2JKNjNaejVVbFl5S1lxb3NQX2h0bWxIYWZmS3FGVi1sOGN6UnFNcE51Q2RjQl9XY05OdWVvTmlyRHNDeW5xQQ?oc=5",
-    "type": "TKP",
-    "prefix": "🌐 📰",
-    "summary": "Haberin detaylarına ulaşmak için aşağıdaki 'Habere Git' butonunu kullanabilirsiniz.",
-    "image": null,
-    "keyword": "TRABZON"
-  },
-  {
-    "id": "YRL_1347850c",
-    "title": "Haber61 canlı yayınında Trabzonspor'a eleştiri! \"Bu takım 2 golle yıkılır mı?\"",
-    "source": "Haber61",
-    "time": "13/12/2026 22:57",
-    "link": "https://www.haber61.net/trabzonspor/haber61-canli-yayininda-trabzonspor-a-elestiri-bu-takim-2-golle-yikilir-mi/652551",
-    "type": "YRL",
-    "prefix": "🌊",
-    "summary": "Trabzonspor'un Fenerbahçe karşısında aldığı 3-1'lik mağlubiyet, Haber61 canlı yayınında değerlendirildi. Bordo-mavililerin saha içerisindeki performansı ve Thomas Reis'in tercihleri eleştirildi.",
-    "image": null,
-    "keyword": ""
-  },
-  {
-    "id": "TKP_ad75fd24",
-    "title": "TÜRK-İŞ Trabzon’da vergi adaleti için meydana çıkacak - 61SAAT",
-    "source": "Google Haberler",
-    "time": "13/12/2026 22:57",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblBEWjRRYTI2Q3cwa0hVYmlUdUJmOEVJaWwxOGFSWWZuT2trS2QzZWVkeW1oTXBtWDcxTzB1cFZKZXZZbXNZRmZOcHR1TFZJa3BZR1BTemxxRzNkVXk2MEswZ0VPeGxuZlU2OEFwdERtN0NtSFZ0TzlGdVEwc01zSUNoQ3FRSEpvZTA1UA?oc=5",
-    "type": "TKP",
-    "prefix": "🌐 📰",
-    "summary": "Haberin detaylarına ulaşmak için aşağıdaki 'Habere Git' butonunu kullanabilirsiniz.",
-    "image": null,
-    "keyword": "TRABZON"
-  },
-  {
-    "id": "TKP_cbc89f23",
-    "title": "Andre Onana Sessiz Kalmadı! “Adil Olmayan Kararlar Görüyorsunuz” - Taka Gazete",
-    "source": "Google Haberler",
-    "time": "13/12/2026 22:57",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEZpbDVYR3RJczdlSmZ4SkhRUHZpa25vU3JqV191Rm5PMHB5a1RFaHhUd2pocnN3R2dJM3VfYlE1Uk1acFlUbFJKOG9KNFVLNm54dVVrb3JnOUdXT2dKUTlhRG9MSzhub1lzLUREcVRCWFhUV3h1anBrcVhrRTBkUW54MzRWak1tVHFqMnI0d05xZnJmd2c?oc=5",
-    "type": "TKP",
-    "prefix": "🌐 📰",
-    "summary": "Haberin detaylarına ulaşmak için aşağıdaki 'Habere Git' butonunu kullanabilirsiniz.",
-    "image": null,
-    "keyword": "TAKA"
   }
 ]
