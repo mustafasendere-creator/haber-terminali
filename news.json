@@ -1,5 +1,77 @@
 [
   {
+    "id": "GND_2dccd7c2",
+    "title": "Acılı ailenin yasını bile tutmasına izin vermediler... Kayra Ataman'ın ailesi tehdit altında",
+    "source": "OdaTV",
+    "time": "15/12/2026 06:58",
+    "link": "https://www.odatv.com/guncel/kayra-atamanin-ailesi-tehdit-altinda-suc-duyurusunda-bulundular-120175171",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Ankara'da parkta çıkan tartışmada 17 yaşındaki Kayra Ataman'ın ailesinin, şikayetlerini geri çekmeleri için ölümle tehdit edildiği ortaya çıktı. Aile, Ankara Cumhuriyet Başsavcılığına başvurarak şüphelilerin kimliğinin belirlenmesi için suç duyurusunda bulundu.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/14/kayra-atamanin-ailesi-tehdit-altinda-suc-duyurusunda-bulundular-wtjb.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_4bd9c6dd",
+    "title": "Rüyamda görsem…",
+    "source": "Ekonomim",
+    "time": "15/12/2026 06:58",
+    "link": "https://www.ekonomim.com/kose-yazisi/ruyamda-gorsem/937563",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "",
+    "image": "https://img.ekonomim.com/rcman/Cw150h84q95gc/assets/web/images/default.png?v=3",
+    "keyword": ""
+  },
+  {
+    "id": "GND_88d1bbe5",
+    "title": "Amazonların sembol ismi hayatını kaybetti! Üç günlük yas ilan edildi",
+    "source": "Haber Global",
+    "time": "15/12/2026 06:58",
+    "link": "https://haberglobal.com/dunya/amazonlarin-sembol-ismi-raoni-metuktire-hayatini-kaybetti-brezilyada-uc-gunluk-yas-ilan-edildi-558103",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Amazon yağmur ormanlarının korunması ve yerli halkların hakları için verdiği mücadeleyle dünya çapında tanınan Raoni Metuktire, hayatını kaybetti. Yaklaşık 94 yaşında yaşamını yitiren yerli liderin ölümü nedeniyle Brezilya'da üç günlük ulusal yas ilan edildi.",
+    "image": "https://i.haberglobal.com/storage/files/images/2026/12/15/amazonlarin-sembol-ismi-raoni-metuktire-hayatini-kaybetti-brezilyada-uc-gunluk-yas-ilan-edildi-6get.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_c86c5549",
+    "title": "Asgari ücrette gözler ikinci toplantıya çevrildi",
+    "source": "TRT Haber",
+    "time": "15/12/2026 06:58",
+    "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-gozler-ikinci-toplantiya-cevrildi-966559.html",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını bugün Çalışma ve Sosyal Güvenlik Bakanlığında gerçekleştirecek.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_9bcec418",
+    "title": "Brezilya lideri Lula da Silva'dan gümrük vergilerinin silah olarak kullanılmasına tepki",
+    "source": "TRT Haber",
+    "time": "15/12/2026 06:58",
+    "link": "https://www.trthaber.com/haber/dunya/brezilya-lideri-lula-da-silvadan-gumruk-vergilerinin-silah-olarak-kullanilmasina-tepki-966561.html",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Brezilya Devlet Başkanı Luiz Inacio Lula da Silva, ülkeler arası müzakerelerde gümrük vergilerinin \"ayrımcı\" biçimde ve \"bir silah olarak\" kullanılmasına tepki gösterdi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_8f3fba39",
+    "title": "Kar ve sağanak aynı anda geliyor: Meteoroloji riskli bölgeleri açıkladı",
+    "source": "Evrensel",
+    "time": "15/12/2026 06:58",
+    "link": "https://www.evrensel.net/haber/6013935/kar-ve-saganak-ayni-anda-geliyor-meteoroloji-riskli-bolgeleri-acikladi",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Marmara, Akdeniz ve İç Anadolu'da kuvvetli yağış ve rüzgar bekleniyor. Adana, Antalya ve Isparta çevrelerinde sel riski var. Adana ve Mersin için de sarı kodlu uyarı yapıldı.",
+    "image": "https://www.evrensel.net/images/1280/upload/dosya/374672.jpg",
+    "keyword": ""
+  },
+  {
     "id": "TKP_439aef9d",
     "title": "Sinagog saldırısı planı yapay zekâ sohbetinde deşifre oldu - Şalom Gazetesi",
     "source": "Google Haberler",
@@ -4725,78 +4797,6 @@
     "prefix": "🔔",
     "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ve Azerbaycan Cumhurbaşkanı İlham Aliyev, ABD'de düzenlenen G20 Liderler Zirvesi'ne katıldı. Zirve kapsamında devlet ve hükümet başkanları için resmi karşılama töreni düzenlendi.",
     "image": "https://i.haberglobal.com/storage/files/images/2026/12/14/cumhurbaskani-erdogan-ve-aliyev-g20-liderler-zirvesinde-resmi-karsilama-toreni-basladi-f7v6.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_f1726756",
-    "title": "G20 Liderler Zirvesi başladı: Erdoğan, Aliyev ve Paşinyan Miami'de bir araya geldi",
-    "source": "Haber Global",
-    "time": "14/12/2026 23:38",
-    "link": "https://haberglobal.com/gundem/g20-liderler-zirvesi-basladi-erdogan-aliyev-ve-pasinyan-miamide-bir-araya-geldi-558071",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "ABD'nin Miami kentinde düzenlenen G20 Liderler Zirvesi başladı. Cumhurbaşkanı Recep Tayyip Erdoğan, zirve kapsamında Azerbaycan Cumhurbaşkanı İlham Aliyev ve Ermenistan Başbakanı Nikol Paşinyan ile bir araya geldi.",
-    "image": "https://i.haberglobal.com/storage/files/images/2026/12/14/g20-liderler-zirvesi-basladi-erdogan-aliyev-ve-pasinyan-miamide-bir-araya-geldi-5g0y.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_24c98874",
-    "title": "Trump'tan G20 Zirvesi'nde peş peşe mesajlar: Rusya-Ukrayna savaşında ateşkes için tarih verdi",
-    "source": "Haber Global",
-    "time": "14/12/2026 23:38",
-    "link": "https://haberglobal.com/gundem/trumptan-g20-zirvesinde-pes-pese-mesajlar-rusya-ukrayna-savasinda-ateskes-icin-tarih-verdi-558072",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "ABD Başkanı Donald Trump, Miami'de düzenlenen G20 Liderler Zirvesi'nin açılışında küresel ticaret, enerji politikaları, İran ve Rusya-Ukrayna savaşına ilişkin açıklamalarda bulundu. Rusya ile Ukrayna arasında 31 Aralık-2 Ocak tarihlerinde ateşkes uygulanacağını açıklayan Trump, Venezuela petrolü konusunda da dikkat çeken mesajlar verdi.",
-    "image": "https://i.haberglobal.com/storage/files/images/2026/12/14/trumptan-g20-zirvesinde-pes-pese-mesajlar-rusya-ukrayna-savasinda-ateskes-icin-tarih-verdi-qter.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_f974fa9a",
-    "title": "Finlandiya Cumhurbaşkanı Stubb'dan yapay zeka uyarısı: Önümüzdeki altı ay içinde bir felaket yaşanabilir",
-    "source": "Evrensel",
-    "time": "14/12/2026 23:38",
-    "link": "https://www.evrensel.net/haber/6013920/finlandiya-cumhurbaskani-stubb-dan-yapay-zeka-uyarisi-onumuzdeki-alti-ay-icinde-bir-felaket-yasanabilir",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Finlandiya Cumhurbaşkanı Alexander Stubb, G20 Zirvesi'nde yapay zekanın önümüzdeki altı ay içinde ciddi bir felakete yol açabileceğini belirterek teknolojinin güvenli şekilde geliştirilmesi için uluslararası işbirliği çağrısında bulundu.",
-    "image": "https://www.evrensel.net/images/1280/upload/dosya/374649.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_e9bae594",
-    "title": "EuroLeague’de format değişikliği: 24 takım, iki konferans ve franchise modeli",
-    "source": "Evrensel",
-    "time": "14/12/2026 23:38",
-    "link": "https://www.evrensel.net/haber/6013921/euroleague-de-format-degisikligi-24-takim-iki-konferans-ve-franchise-modeli",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "EuroLeague’de 2027-28 sezonundan itibaren takım sayısı 20’den 24’e çıkarılacak ve franchise modeline geçilecek. Yeni formatta takımlar iki konferansa ayrılırken Play-In Turnuvası genişletilecek, kulüplerin yayın gelirleri de artacak.",
-    "image": "https://www.evrensel.net/images/1280/upload/dosya/310230.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_591b5c9b",
-    "title": "Boeing, Washington eyaletinde 835 kişiyi işten çıkaracak",
-    "source": "Evrensel",
-    "time": "14/12/2026 23:38",
-    "link": "https://www.evrensel.net/haber/6013922/boeing-washington-eyaletinde-835-kisiyi-isten-cikaracak",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "ABD merkezli uçak üreticisi Boeing, gelecek yıl ülkenin Washington eyaletinde 835 kişiyi işten çıkaracağını duyurdu.",
-    "image": "https://www.evrensel.net/images/1280/upload/dosya/271221.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_32dc560e",
-    "title": "Erdoğan G20'de konuştu: Türkiyesiz bir Avrupa ekonomisinin rekabet gücü azalır",
-    "source": "BirGün",
-    "time": "14/12/2026 23:37",
-    "link": "https://www.birgun.net/haber/erdogan-g20-de-konustu-turkiyesiz-bir-avrupa-ekonomisinin-rekabet-gucu-azalir-752034",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "G20 Liderler Zirvesi'nde konuşan AKP Genel Başkanı ve Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye ekonomisinin 25 çeyrektir büyüdüğünü belirtti. Erdoğan, “Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz” dedi.",
-    "image": "https://static.birgun.net/resim/haber/2026/12/14/erdogan-g20-de-konustu-turkiye-siz-bir-avrupa-ekonomisinin-rekabet-gucu-azalir.jpg",
     "keyword": ""
   }
 ]
