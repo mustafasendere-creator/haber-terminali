@@ -1,5 +1,53 @@
 [
   {
+    "id": "SOC_0a0bbfbd",
+    "title": "🗣️ F-35 Düğümü Miami'de Çözüldü! ABD'de Erdoğan-Trump Zirvesi Gerçekleşti",
+    "source": "YouTube",
+    "time": "15/12/2026 03:16",
+    "link": "https://www.youtube.com/watch?v=VBsFabBewvw",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 S:HABER | YouTube Video (ID: VBsFabBewvw)",
+    "image": "https://img.youtube.com/vi/VBsFabBewvw/hqdefault.jpg",
+    "keyword": "S:HABER"
+  },
+  {
+    "id": "SOC_55ef2ee4",
+    "title": "🗣️ Cumhurbaşkanı Erdoğan ABD'den F-35'lerle Dönüyor: Fatih Atik Miami'den Aktardı - TGRT Haber",
+    "source": "YouTube",
+    "time": "15/12/2026 03:16",
+    "link": "https://www.youtube.com/watch?v=bjLGy3HF2e0",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 S:HABER | YouTube Video (ID: bjLGy3HF2e0)",
+    "image": "https://img.youtube.com/vi/bjLGy3HF2e0/hqdefault.jpg",
+    "keyword": "S:HABER"
+  },
+  {
+    "id": "SOC_905f35ca",
+    "title": "🗣️ “F-35'ler Türkiye'ye Geliyor!” Fatih Atik Miami'den Aktardı - TGRT Haber",
+    "source": "YouTube",
+    "time": "15/12/2026 03:16",
+    "link": "https://www.youtube.com/watch?v=oDfavmghUlI",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 S:HABER | YouTube Video (ID: oDfavmghUlI)",
+    "image": "https://img.youtube.com/vi/oDfavmghUlI/hqdefault.jpg",
+    "keyword": "S:HABER"
+  },
+  {
+    "id": "SOC_09bdd74f",
+    "title": "🗣️ Trump: S-400'lerin Nereye Gideceğini Biliyorum ama Söylemiyorum",
+    "source": "YouTube",
+    "time": "15/12/2026 03:16",
+    "link": "https://www.youtube.com/watch?v=cr9gfagBw5w",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 S:HABER | YouTube Video (ID: cr9gfagBw5w)",
+    "image": "https://img.youtube.com/vi/cr9gfagBw5w/hqdefault.jpg",
+    "keyword": "S:HABER"
+  },
+  {
     "id": "GND_8b4b598b",
     "title": "Bloomberg'den S-400 iddiası: Türkiye, Endonezya'ya transfer sürecini başlattı",
     "source": "Ekonomim",
@@ -4749,54 +4797,6 @@
     "prefix": "🔔",
     "summary": "Saldırılarda, Microsoft yazılımında kısa süre önce ortaya çıkarılan bir güvenlik açığından yararlanıldığı bildirildi. Türkiye'de de Siber Güvenlik Başkanlığı bu açığa karşı uyarı yayımlamıştı.",
     "image": null,
-    "keyword": ""
-  },
-  {
-    "id": "GND_ef8d9ce2",
-    "title": "Asgari ücret görüşmelerinde ikinci toplantının saati belli oldu",
-    "source": "BirGün",
-    "time": "14/12/2026 22:38",
-    "link": "https://www.birgun.net/haber/asgari-ucret-gorusmelerinde-ikinci-toplantinin-saati-belli-oldu-752026",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "2027 yılında geçerli olacak asgari ücreti belirlemek üzere çalışmalarını sürdüren Asgari Ücret Tespit Komisyonu, 15 Aralık saat 09.00'da ikinci kez toplanacak.",
-    "image": "https://static.birgun.net/resim/haber/2026/12/14/asgari-ucret-gorusmelerinde-ikinci-toplantinin-saati-belli-oldu.webp",
-    "keyword": ""
-  },
-  {
-    "id": "GND_f892f224",
-    "title": "Ülkü İnanlı'dan iktidara tepki: Kazanamadığınız İstanbul'u halka rağmen ele geçirmeye çalışıyorsunuz",
-    "source": "BirGün",
-    "time": "14/12/2026 22:38",
-    "link": "https://www.birgun.net/haber/ulku-inanli-dan-iktidara-tepki-kazanamadiginiz-istanbul-u-halka-ragmen-ele-gecirmeye-calisiyorsunuz-752027",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "İBB Meclisi’nde AKP’ye geçen meclis üyelerine ilişkin konuşan YENİ Parti Grup Başkanvekili Ülkü İnanlı, soruşturmaların parti değişiklikleri için baskı aracı olarak kullanıldığını söyledi. İnanlı, “Kazanamadığınız İstanbul’u, meclis üyelerine rozet takıp devşirerek mi alacaksınız?” diye sordu.",
-    "image": "https://static.birgun.net/resim/haber/2026/12/14/ulku-inanli-dan-akp-ye-tepki-kazanamadiginiz-istanbul-u-halka-ragmen-ele-gecirmeye-calisiyorsunuz.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_04bbf23f",
-    "title": "Finlandiya Cumhurbaşkanı Stubb: 6 ay içinde yapay zeka felaketi yaşanabilir",
-    "source": "BirGün",
-    "time": "14/12/2026 22:38",
-    "link": "https://www.birgun.net/haber/finlandiya-cumhurbaskani-stubb-6-ay-icinde-yapay-zeka-felaketi-yasanabilir-752028",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "G20 Liderler Zirvesi’nde konuşan Finlandiya Cumhurbaşkanı Alexander Stubb, gelecek 6 ay içinde siber güvenlik veya kontrolden çıkan modeller kaynaklı bir \"yapay zeka felaketi\" yaşanabileceğini öngördüğünü belirterek küresel iş birliği çağrısı yaptı.",
-    "image": "https://static.birgun.net/resim/haber/2026/12/14/finlandiya-cumhurbaskani-stubb-6-ay-icinde-yapay-zeka-felaketi-yasanabilir.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_9d8c58c8",
-    "title": "Bir sigara grubuna daha zam geldi",
-    "source": "BirGün",
-    "time": "14/12/2026 22:38",
-    "link": "https://www.birgun.net/haber/bir-sigara-grubuna-daha-zam-geldi-752029",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Tekel Bayileri Yardımlaşma Derneği Başkanı Erol Dündar, JTI sigara grubuna 5 lira zam geldiğini duyurdu. Zamla birlikte gruptaki en ucuz sigara 120 liraya, en pahalı sigara ise 135 liraya yükseldi.",
-    "image": "https://static.birgun.net/resim/haber/2026/12/14/bir-sigara-grubuna-daha-zam-geldi.jpg",
     "keyword": ""
   }
 ]
