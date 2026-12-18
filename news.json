@@ -1,5 +1,77 @@
 [
   {
+    "id": "GND_33a7e62d",
+    "title": "Irak Başbakanı Zeydi, Kataib Hizbullah'ın çekildiği Curf el-Sahr'a girdi",
+    "source": "OdaTV",
+    "time": "19/12/2026 02:18",
+    "link": "https://www.odatv.com/guncel/irak-basbakani-zeydi-kataib-hizbullahin-cekildigi-curf-el-sahra-girdi-120175969",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Irak Başbakanı Ali Zeydi, Kataib Hizbullah'ın (Irak Hizbullah Tugayları) çekildiği stratejik öneme sahip Curf el-Sahr bölgesini ziyaret ederek sivil ve askeri tesisler ile altyapıyı inceledi. Zeydi, Irak'ta silahlı gruplara yer olmadığını söyledi.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/19/irak-basbakani-zeydi-kataib-hizbullahin-cekildigi-curf-el-sahra-girdi-fljw.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_5df92745",
+    "title": "Trump: Kuzey Kore lideri Kim Jong Un ile bir görüşme planlanacak",
+    "source": "Habertürk",
+    "time": "19/12/2026 02:18",
+    "link": "https://www.haberturk.com/dunya/trump-carpici-ve-olumlu-bir-gelisme-yasanacak-3936169",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "ABD Başkanı Donald Trump, Küba'nın yıllardır ABD'ye karşı \"düşmanca\" bir tutum içinde olduğunu iddia ederek, iki yıl dolmadan Küba ile ilgili çok \"çarpıcı ve olumlu\" bir gelişme yaşanacağını düşündüğünü belirtti. Güney Kore Devlet Başkanı Lee Jae Myung ile bu ülkeye verdikleri ticaret açığını görüşeceklerini belirten ABD Başkanı, hiçbir ülkeye açık vermek istemediklerini bildirdi. Öte yandan Trump, \"Sanırım gelecek yıl içinde Kuzey Kore lideri Kim Jong Un ile bir görüşme planlanacak.\" ifadesini kullandı",
+    "image": "https://im.haberturk.com/l/2026/12/19/ver1797634357/3936169/jpg/1920x1080",
+    "keyword": ""
+  },
+  {
+    "id": "GND_78620316",
+    "title": "Trump, hiçbir ülkeye ticaret açığı vermek istemediklerini söyledi",
+    "source": "Anadolu Ajansı",
+    "time": "19/12/2026 02:17",
+    "link": "https://www.aa.com.tr/tr/dunya/trump-hicbir-ulkeye-ticaret-acigi-vermek-istemediklerini-soyledi/4164315",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "ABD Başkanı Donald Trump, Güney Kore Devlet Başkanı Lee Jae Myung ile bu ülkeye verdikleri ticaret açığını görüşeceklerini belirterek, hiçbir ülkeye açık vermek istemediklerini bildirdi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_bbe5d9d6",
+    "title": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+    "source": "Anadolu Ajansı",
+    "time": "19/12/2026 02:17",
+    "link": "https://www.aa.com.tr/tr/ekonomi/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-/4164316",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Claude yapay zeka modellerinin geliştiricisi Anthropic'in piyasa değeri, hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıktı.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "SOC_7307fa9a",
+    "title": "🗣️ 빈티지 덕후 집순이 일상 브이로그 | 부모님이 딸 집에 오기 무서운 이유. 맥도날드 해피밀 치이카와 오픈런 1차 언박싱⭐밥버거. 메가커피 어묵탕 | vintage home vlog",
+    "source": "YouTube",
+    "time": "19/12/2026 02:16",
+    "link": "https://www.youtube.com/watch?v=j3uPMqpAXzs",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 S:TRABZON | YouTube Video (ID: j3uPMqpAXzs)",
+    "image": "https://img.youtube.com/vi/j3uPMqpAXzs/hqdefault.jpg",
+    "keyword": "S:TRABZON"
+  },
+  {
+    "id": "SOC_e10f6cf4",
+    "title": "🗣️ Yeşilçam’ın hafızalara kazınan Alyazmalım kamyoneti Trabzon’da: “Türkan Şoray görünce duygulanacak”",
+    "source": "YouTube",
+    "time": "19/12/2026 02:16",
+    "link": "https://www.youtube.com/watch?v=QHYyj8h5Yig",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 TRABZON | YouTube Video (ID: QHYyj8h5Yig)",
+    "image": "https://img.youtube.com/vi/QHYyj8h5Yig/hqdefault.jpg",
+    "keyword": "TRABZON"
+  },
+  {
     "id": "GND_327785fd",
     "title": "MHP'den fon çıkışı: O anlayışa tepki",
     "source": "OdaTV",
@@ -4725,78 +4797,6 @@
     "prefix": "🔔",
     "summary": "Epic Games'in 19 Aralık'a kadar ücretsiz verdiği oyun belli oldu. Bu sefer oyunseverler mutfakta kaosa hazırlıklı olmalılar.",
     "image": "https://media.cumhuriyet.com.tr/Archive/f8643b24-4768-46d0-b212-44c2e6ff8680.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_f1774ba0",
-    "title": "Bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor?",
-    "source": "Cumhuriyet",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.cumhuriyet.com.tr/bilim-teknoloji/bir-yapay-zeka-araci-siber-saldirilari-nasil-hizlandiriyor-2566148",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Siber saldırılardaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor.",
-    "image": "https://media.cumhuriyet.com.tr/Archive/8074cd61-2bc6-4945-bc0c-3b4668469da9.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_ca4b65fe",
-    "title": "Ne küfleniyor ne bayat koku bırakıyor: Rengi canlı ev yapımı şalgam suyu tarifi",
-    "source": "Cumhuriyet",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.cumhuriyet.com.tr/gurme/ne-kufleniyor-ne-bayat-koku-birakiyor-rengi-canli-ev-yapimi-salgam-suyu-tarifi-2566137",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Ev yapımı şalgam suyunda yüzeyde küf oluşması, acılığın dengesiz kalması, bulgur ununun bayat koku bırakması ve bozulma en sık karşılaşılan sorunlar arasında yer alıyor. Sterilize cam kavanozda 1 kilo mor havuç ile tülbent keseye alınmış bulgur unu ve nohudu iyotsuz kaya tuzuyla buluşturup güneş görmeyen yerde 10-15 gün mayalandırmak, ardından sıkmadan süzüp buzdolabında dinlendirmek berrak ve dengeli bir sonuç sunuyor.",
-    "image": "https://media.cumhuriyet.com.tr/Archive/a6a7212d-32e3-4078-9051-4c5dc053e064.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_34ce2fca",
-    "title": "Ankara merkezli yasa dışı bahis operasyonunda 25 tutuklama",
-    "source": "Cumhuriyet",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/ankara-merkezli-yasa-disi-bahis-operasyonunda-25-tutuklama-2566185",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Ankara merkezli 7 ilde düzenlenen yasa dışı bahis operasyonunda gözaltına alınan şüphelilerden 25’i tutuklandı, 10’u hakkında adli kontrol kararı verildi. Şüphelilerin banka hesaplarında son 5 ayda 3 milyar 371 milyon 923 bin 389 liralık işlem hacmi tespit edildi.",
-    "image": "https://media.cumhuriyet.com.tr/Archive/2d8703db-680e-4156-b162-1b8504b82e60.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_9c058856",
-    "title": "Berlin'de sekiz ülkeden İran ihtilafına diplomatik çözüm çağrısı",
-    "source": "DW Türkçe",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.dw.com/tr/berlin-de-sekiz-ülkeden-i̇ran-ihtilafına-diplomatik-çözüm-çağrısı/a-80264991",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Almanya ev sahipliğinde yapılan ve Türkiye'den Dışişleri Bakanı Hakan Fidan'ın katıldığı R4+E4 ülkeleri toplantısında, İran ile ihtilafa diplomatik çözüm çağrısı yapıldı.",
-    "image": null,
-    "keyword": ""
-  },
-  {
-    "id": "GND_575fa2f4",
-    "title": "\"Trump Yolu\" Türkiye'nin bölgedeki gücünü artırır mı?",
-    "source": "DW Türkçe",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.dw.com/tr/trump-yolu-türkiye-nin-bölgedeki-gücünü-artırır-mı/a-80262754",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Trump Yolu'nun Orta Asya'ya uzanması, Türkiye ve ABD'nin bölgedeki nüfuzunu güçlendirebilir. Yeni ticaret koridoru, Rusya ve İran'ın stratejik önemini ise azaltabilir.",
-    "image": null,
-    "keyword": ""
-  },
-  {
-    "id": "GND_baca6afd",
-    "title": "Belçika'da 6 bini aşkın sahte sanat eserine el kondu: Suç örgütü Türkiye'ye de uzanmış",
-    "source": "Diken",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.diken.com.tr/belcikada-6-bini-askin-sahte-sanat-eserine-el-kondu-suc-orgutu-turkiyeye-de-uzanmis/",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Belçika'da 6 bini aşkın sahte sanat eserine el kondu: Suç örgütü Türkiye'ye de uzanmış 18.12.2026 Diken Belçika'da ünlü ressamların eserlerinin sahtelerini üreterek sattığı belirtilen uluslararası suç örgütü odaklı soruşturmada 5 bin 500 ila 6 bin 500 sanat eserine el konuldu. The post Belçika'da 6 bini aşkın sahte sanat eserine el kondu: Suç örgütü Türkiye'ye de uzanmış appeared first on #sitelinkat 18.12.2026 .",
-    "image": null,
     "keyword": ""
   }
 ]
