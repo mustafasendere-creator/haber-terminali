@@ -1,5 +1,41 @@
 [
   {
+    "id": "GND_8d822c98",
+    "title": "Bakan Bolat'tan 'büyük kayıp' uyarısı",
+    "source": "OdaTV",
+    "time": "19/12/2026 02:58",
+    "link": "https://www.odatv.com/ekonomi/bakan-bolattan-buyuk-kayip-uyarisi-120175971",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Ticaret Bakanı Ömer Bolat, \"Made in EU düzenlemesinin Türkiye’yi dışlaması halinde Avrupa’nın da bu karardan büyük zarar göreceği uyarısında bulundu. Bakan Bolat, Avrupa Birliği’nin yaptığı anlaşmalara sadakat göstermesini beklediklerini ifade etti.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/19/bakan-bolattan-buyuk-kayip-uyarisi-dmjd.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_fe3f59e5",
+    "title": "KADEM'in 10. İnovasyonda Kadın Girişimcilik Kampı'nda ödüller sahiplerini buldu",
+    "source": "Anadolu Ajansı",
+    "time": "19/12/2026 02:57",
+    "link": "https://www.aa.com.tr/tr/gundem/kademin-10-inovasyonda-kadin-girisimcilik-kampinda-oduller-sahiplerini-buldu/4164318",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Kadın ve Demokrasi Vakfı (KADEM) tarafından bu yıl ilk kez uluslararası ölçekte düzenlenen 10. İnovasyonda Kadın Girişimcilik Kampı'nın ödül töreni gerçekleştirildi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_dbab0b33",
+    "title": "Irak Başbakanı Zeydi, Ketaib Hizbullah’ın çekildiği Curf es-Sahar’da incelemelerde bulundu",
+    "source": "Anadolu Ajansı",
+    "time": "19/12/2026 02:57",
+    "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ketaib-hizbullah-in-cekildigi-curf-es-sahar-da-incelemelerde-bulundu/4164322",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Irak Başbakanı Ali ez-Zeydi, Babil vilayetine bağlı Curf es-Sahar’da saha incelemeleri yaptı.",
+    "image": null,
+    "keyword": ""
+  },
+  {
     "id": "GND_bcfe49b1",
     "title": "Osmaniye’de motosiklet sürücüsünün hayatını kaybettiği kaza kamerada",
     "source": "OdaTV",
@@ -4761,42 +4797,6 @@
     "prefix": "🔔",
     "summary": "Silivri Belediyesindeki bazı iş ve işlemlerde usulsüzlük yapıldığı iddiasıyla yürütülen soruşturma kapsamında tutuklu bulunan eski CHP Silivri İlçe Başkanı İbrahim Kömür ile Nihat Nahit Sarayönü, adli kontrol şartıyla tahliye edildi",
     "image": "https://im.haberturk.com/l/2026/12/18/ver1797617777/3936129/jpg/1920x1080",
-    "keyword": ""
-  },
-  {
-    "id": "GND_d1f1cd72",
-    "title": "Ukrayna: Üçlü müzakere yılbaşından sonra",
-    "source": "Habertürk",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.haberturk.com/dunya/ukrayna-uclu-muzakere-yilbasindan-sonra-3936130",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD ve Rusya'yla üçlü müzakerelerin yeni turunun yılbaşı tatillerinden sonra düzenlenebileceğini bildirdi",
-    "image": "https://im.haberturk.com/l/2026/12/18/ver1797618298/3936130/jpg/1920x1080",
-    "keyword": ""
-  },
-  {
-    "id": "GND_d9cf2629",
-    "title": "Anthropic CEO'su yapay zekanın kontrolüne yönelik konuştu",
-    "source": "Cumhuriyet",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.cumhuriyet.com.tr/bilim-teknoloji/anthropic-ceo-su-yapay-zekanin-kontrolune-yonelik-konustu-2566141",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "ABD'li yapay zeka şirketi Anthropic'in üst yöneticisi (CEO) Dario Amodei, yapay zekaya ilişkin kritik kararların yalnızca özel şirketlere bırakılmaması gerektiğini söyledi.",
-    "image": "https://media.cumhuriyet.com.tr/Archive/51c37907-cb02-45c0-a4ae-99035dc203b4.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_322555c0",
-    "title": "Kendisinden haber alınamayan adam koltukta ölü olarak bulundu",
-    "source": "Cumhuriyet",
-    "time": "18/12/2026 21:38",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/kendisinden-haber-alinamayan-adam-koltukta-olu-olarak-bulundu-2566142",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Aydın’ın Efeler ilçesinde yakınlarının bir süredir haber alamadığı Mehmet Ali Yıldırım, yalnız yaşadığı evde koltukta hareketsiz halde bulundu. Yıldırım’ın hayatını kaybettiği belirlendi.",
-    "image": "https://media.cumhuriyet.com.tr/Archive/9c39ac81-3fd7-4f6f-bbc5-f11674526fe8.jpg",
     "keyword": ""
   }
 ]
