@@ -1,5 +1,65 @@
 [
   {
+    "id": "GND_abbd0c91",
+    "title": "Gülistan Doku soruşturması: Eski emniyet müdürü hakkında suç duyurusu",
+    "source": "Ekonomim",
+    "time": "20/12/2026 02:58",
+    "link": "https://www.ekonomim.com/gundem/gulistan-doku-sorusturmasi-eski-emniyet-muduru-hakkinda-suc-duyurusu-haberi-938646",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "2020 yılından bu yana kendisinden haber alınamayan üniversite öğrencisi Gülistan Doku'nun kaybolmasına ilişkin soruşturmada yeni bir gelişme yaşandı. Doku ailesinin avukatı Ali Çimen, dönemin Tunceli İl Emniyet Müdürü Yılmaz Delen hakkında Erzurum Cumhuriyet Başsavcılığına suç duyurusunda bulundu.",
+    "image": "https://img.ekonomim.com/rcman/Cw150h84q95gc/storage/files/images/2026/08/31/gulistan-doku-sorusturmasi-gurkan-gurdal-hakkinda-tutuklama-karari-fkdp_cover.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_745ae77f",
+    "title": "Akdeniz'de 4 büyüklüğünde deprem",
+    "source": "Anadolu Ajansı",
+    "time": "20/12/2026 02:57",
+    "link": "https://www.aa.com.tr/tr/gundem/akdenizde-4-buyuklugunde-deprem/4164853",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_493e63fc",
+    "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
+    "source": "Anadolu Ajansı",
+    "time": "20/12/2026 02:57",
+    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "YRL_b9a92ed1",
+    "title": "Trabzonspor’dan Van depremi sonrası geçmiş olsun mesajı",
+    "source": "Haber61",
+    "time": "20/12/2026 02:57",
+    "link": "https://www.haber61.net/trabzonspor/trabzonspor-dan-van-depremi-sonrasi-gecmis-olsun-mesaji/653221",
+    "type": "YRL",
+    "prefix": "🌊",
+    "summary": "Van’ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin ardından Trabzonspor’dan geçmiş olsun mesajı yayımladı.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "TKP_b9a92ed1",
+    "title": "Trabzonspor’dan Van depremi sonrası geçmiş olsun mesajı",
+    "source": "Haber61",
+    "time": "20/12/2026 02:57",
+    "link": "https://www.haber61.net/trabzonspor/trabzonspor-dan-van-depremi-sonrasi-gecmis-olsun-mesaji/653221",
+    "type": "TKP",
+    "prefix": "🎯",
+    "summary": "Van’ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin ardından Trabzonspor’dan geçmiş olsun mesajı yayımladı.",
+    "image": null,
+    "keyword": "TRABZON"
+  },
+  {
     "id": "TKP_c0b617c6",
     "title": "Trabzonspor'da Mohamed Salah Sevinci! Kocaelispor Maçı Öncesi Trabzon'a Döndü - Karadeniz Gazetesi",
     "source": "Google Haberler",
@@ -4737,66 +4797,6 @@
     "prefix": "🔔",
     "summary": "Düzce’de narkotik ekiplerinin Anadolu Otoyolu’nda durdurduğu araçtaki peluş ayıdan 233 gram metamfetamin ve 16 bin sentetik ecza hapı çıktı. Gözaltına alınan şüphelilerden R.P. tutuklanırken S.Ş. adli kontrolle serbest bırakıldı.",
     "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/19/duzcede-uyusturucu-operasyonu-pelus-ayinin-sahibine-tutuklama-wk92.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_81fb7535",
-    "title": "Hamsi palamutun tahtına oturdu! 150 liradan kapış kapış gidiyor",
-    "source": "Ekonomim",
-    "time": "19/12/2026 20:38",
-    "link": "https://www.ekonomim.com/ekonomi/hamsi-palamutun-tahtina-oturdu-150-liradan-kapis-kapis-gidiyor-haberi-938628",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Hamsi fiyatları Karadeniz'deki bolluk nedeni ile birden kiloda 400 liradan 150 liraya indi. İlk etapta kuzey illerinde ucuzlayan hamsinin kilo fiyatının yakın zamanda İstanbul, İzmir ve Ankara'da da düşmesi bekleniyor. Peki hamsi İstanbul Ankara ve İzmir'de kaç liradan satılıyor?",
-    "image": "https://img.ekonomim.com/rcman/Cw150h84q95gc/storage/files/images/2026/11/05/hamsi-zaiz_cover.jpeg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_b62c1d2f",
-    "title": "Zonguldak'ta bir bina daha eğildi",
-    "source": "Habertürk",
-    "time": "19/12/2026 20:38",
-    "link": "https://www.haberturk.com/gundem/zonguldak-ta-daha-once-uc-binanin-coktugu-sokakta-guvenlik-onlemleri-artirildi-3936295",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Zonguldak'ta daha önce üç binanın çöktüğü sokakta, sağanak yağışların ardından zeminde meydana gelen kaymalar nedeniyle üç katlı boş bina geriye doğru eğildi. Sokak yaya geçişine kapatılırken bölgede güvenlik önlemleri alındı",
-    "image": "https://im.haberturk.com/l/2026/12/19/ver1797693694/3936295/jpg/1920x1080",
-    "keyword": ""
-  },
-  {
-    "id": "GND_b189cb15",
-    "title": "Esenler Erokspor'dan 8 gollü galibiyet!",
-    "source": "Habertürk",
-    "time": "19/12/2026 20:38",
-    "link": "https://www.haberturk.com/spor/esenler-erokspor-bandirmaspor-mac-sonucu-iste-esenler-erokspor-bandirmaspor-maci-ozeti-ve-golleri-1-lig-3936294",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Trendyol 1. Lig'in 19. haftasında Esenler Erokspor, sahasında Bandırmaspor'u 8-1 mağlup etti. Recep Niyaz, Kubilay Kanatsızkuş (2), Mame For Faye, Enes Alıç, Guelor Kanga, Burak Çoban ve Yusuf Kocatürk'ün (kk) golleriyle ligde üst üste 7. galibiyetini alan Esenler Erokspor, puanını 33'e yükseltti. Bandırmaspor ise 18 puanda kaldı.",
-    "image": "https://im.haberturk.com/l/2026/12/19/ver1797693711/3936294/jpg/1920x1080",
-    "keyword": ""
-  },
-  {
-    "id": "GND_e801af4b",
-    "title": "400’üncü servis noktasını açtı",
-    "source": "Habertürk",
-    "time": "19/12/2026 20:38",
-    "link": "https://www.haberturk.com/ekonomi/eurorepar-car-service-400uncu-servis-noktasini-antalyada-acti-3936296",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Türkiye'de Tofaş çatısı altında faaliyetlerini çok markalı bakım ve onarım hizmet ağı Eurorepar Car Service, büyüme yolculuğundaki önemli kilometre taşlarından biri olan 400’üncü servis noktasının açılışını Antalya’da gerçekleştirdi",
-    "image": "https://im.haberturk.com/l/2026/12/19/ver1797694097/3936296/jpg/1920x1080",
-    "keyword": ""
-  },
-  {
-    "id": "GND_32bf314a",
-    "title": "Rusya'da yangın: 7 asker can verdi",
-    "source": "Habertürk",
-    "time": "19/12/2026 20:38",
-    "link": "https://www.haberturk.com/dunya/rusya-nin-volgograd-kentindeki-askeri-hastanede-cikan-yanginda-7-asker-oldu-3936297",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Rusya'nın Volgograd kentindeki bir askeri hastanede çıkan yangında 7 sözleşmeli asker hayatını kaybetti, 1 kişi yaralandı. Yangının ilk belirlemelere göre elektrik tesisatındaki kısa devreden kaynaklandığı bildirildi",
-    "image": "https://im.haberturk.com/l/2026/12/19/ver1797694150/3936297/jpg/1920x1080",
     "keyword": ""
   }
 ]
