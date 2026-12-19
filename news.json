@@ -1,5 +1,77 @@
 [
   {
+    "id": "GND_4c5404db",
+    "title": "Van'da 5.7 büyüklüğünde deprem",
+    "source": "OdaTV",
+    "time": "20/12/2026 01:38",
+    "link": "https://www.odatv.com/guncel/van-muradiyede-57-buyuklugunde-deprem-afad-kandilli-aciklamasi-muradiye-depremi-sonrasi-son-durum-120176099",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "AFAD tarafından yapılan açıklamaya göre Van'ın Muradiye ilçesinde 5.7 büyüklüğünde deprem meydana geldi. İçişleri Bakanı Mustafa Çiftçi, tüm ekiplerin bölgede saha tarama çalışmalarına başladığını açıkladı.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/20/van-muradiyede-57-buyuklugunde-deprem-afad-kandilli-aciklamasi-muradiye-depremi-sonrasi-son-durum-kpgi.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_5e5cb182",
+    "title": "Van'daki 5,7'lik depremin ardından uzmanlardan ilk yorum",
+    "source": "Haber Global",
+    "time": "20/12/2026 01:38",
+    "link": "https://haberglobal.com/gundem/vandaki-57lik-depremin-ardindan-uzmanlardan-ilk-yorum-558942",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Van gece yarısı meydana gelen 5,7 büyüklüğündeki depremle uykudan uyandı. Çok sayıda çevre ilden de hissedilen deprem bölgede paniğe neden olurken deprem uzmanlarından ilk yorumlar geldi.",
+    "image": "https://i.haberglobal.com/storage/files/images/2026/12/20/vandaki-57lik-depremin-ardindan-uzmanlardan-ilk-yorum-3vq0.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_7578a1ff",
+    "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
+    "source": "TRT Haber",
+    "time": "20/12/2026 01:38",
+    "link": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Eski Başbakan Binyamin Netanyahunun çağrısıyla Tel Avivdeki Kaplan Meydanı ve ülkenin pek çok noktasında toplanan göstericiler, Gadi Eisenkot hükümetine karşı protestolarını sürdürdü.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_46f949cf",
+    "title": "İsrail Başbakanı Eisenkot, BAE Devlet Başkanı bin Zayid ile ikili ilişkileri görüştü",
+    "source": "TRT Haber",
+    "time": "20/12/2026 01:38",
+    "link": "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-bae-devlet-baskani-bin-zayid-ile-ikili-iliskileri-gorustu-967205.html",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "İsrail Başbakanı Gadi Eisenkot ve Birleşik Arap Emirlikleri BAE Devlet Başkanı Muhammed bin Zayid Al Nahyan iki ülke arasındaki ilişkileri geliştirme yollarını ele aldı.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "YRL_af707ddd",
+    "title": "Van'da 5.7 büyüklüğünde deprem! İlk açıklama geldi",
+    "source": "Kuzey Ekspres",
+    "time": "20/12/2026 01:37",
+    "link": "https://www.kuzeyekspres.com.tr/haber/29365659/vanda-57-buyuklugunde-deprem-ilk-aciklama-geldi",
+    "type": "YRL",
+    "prefix": "🌊",
+    "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi. Çevre illerde de hissedilen sarsıntının ardından ekipler saha taramasına başladı.",
+    "image": "https://static.daktilo.com/sites/1479/uploads/2023/12/04/large/depremm.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "YRL_d8b54aba",
+    "title": "Van'da 5,7 büyüklüğünde deprem! Valilikten ilk açıklama geldi",
+    "source": "Haber61",
+    "time": "20/12/2026 01:37",
+    "link": "https://www.haber61.net/gundem/van-da-5-7-buyuklugunde-deprem-valilikten-ilk-aciklama-geldi/653219",
+    "type": "YRL",
+    "prefix": "🌊",
+    "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
     "id": "GND_51761882",
     "title": "Van'da deprem oldu!",
     "source": "Habertürk",
@@ -4726,77 +4798,5 @@
     "summary": "Haberin detaylarına ulaşmak için aşağıdaki 'Habere Git' butonunu kullanabilirsiniz.",
     "image": null,
     "keyword": "GÜNDEM"
-  },
-  {
-    "id": "YRL_047c33f0",
-    "title": "Türkan Şoray'a Trabzon'da nostaljik karşılama: Al Yazmalım'ın kamyonetiyle buluştu",
-    "source": "Kuzey Ekspres",
-    "time": "19/12/2026 20:37",
-    "link": "https://www.kuzeyekspres.com.tr/haber/29365009/turkan-soraya-trabzonda-nostaljik-karsilama-al-yazmalimin-kamyonetiyle-bulustu",
-    "type": "YRL",
-    "prefix": "🌊",
-    "summary": "2. Altın Taka Film Festivali için Trabzon'da bulunan Türkan Şoray, Kadın Yaşam ve İstihdam Merkezi'ni ziyaret etti ve kostüm sergisini gezdi.",
-    "image": "https://static.daktilo.com/sites/1479/uploads/2026/12/19/large/aw858055-1793553599.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "YRL_ef996dbd",
-    "title": "Trabzonspor’da Büyük Transfer Operasyonu! Richarlison Bitmek Üzere, Ayrılıklar Kapıda",
-    "source": "Taka Gazetesi",
-    "time": "19/12/2026 20:37",
-    "link": "https://www.takagazete.com.tr/trabzonsporda-buyuk-transfer-operasyonu-richarlison-bitmek-uzere-ayriliklar-kapida",
-    "type": "YRL",
-    "prefix": "🌊",
-    "summary": "Trabzonspor’da ara transfer döneminde önemli değişiklikler bekleniyor. Yağız Sabuncuoğlu, Richarlison transferindeki son durumu ve ayrılık ihtimallerini anlattı.",
-    "image": "https://takagazetecomtr.teimg.com/crop/1280x720/takagazete-com-tr/uploads/2026/12/r-i-c-h-a-l.png",
-    "keyword": ""
-  },
-  {
-    "id": "TKP_047c33f0",
-    "title": "Türkan Şoray'a Trabzon'da nostaljik karşılama: Al Yazmalım'ın kamyonetiyle buluştu",
-    "source": "Kuzey Ekspres",
-    "time": "19/12/2026 20:37",
-    "link": "https://www.kuzeyekspres.com.tr/haber/29365009/turkan-soraya-trabzonda-nostaljik-karsilama-al-yazmalimin-kamyonetiyle-bulustu",
-    "type": "TKP",
-    "prefix": "🎯",
-    "summary": "2. Altın Taka Film Festivali için Trabzon'da bulunan Türkan Şoray, Kadın Yaşam ve İstihdam Merkezi'ni ziyaret etti ve kostüm sergisini gezdi.",
-    "image": "https://static.daktilo.com/sites/1479/uploads/2026/12/19/large/aw858055-1793553599.jpg",
-    "keyword": "TAKA"
-  },
-  {
-    "id": "YRL_99afe40a",
-    "title": "MHP Trabzon’dan Sebatspor’a Ziyaret Ve 61 Forma Desteği",
-    "source": "Günebakış",
-    "time": "19/12/2026 20:37",
-    "link": "https://www.gunebakis.com.tr/mhp-trabzondan-sebatspora-ziyaret-ve-61-forma-destegi/29365044",
-    "type": "YRL",
-    "prefix": "🌊",
-    "summary": "MHP Trabzon İl Başkan Yardımcıları Savaş Yılmaz (Gençlik ve Spor) ve Savaş Yılmaz (Türk Dünyası), Sebatspor Kulüp Başkanı Atalay Armutçu’yu ziyaret etti. Ziyarette kulübün hedefleri konuşulurken, 61 adet forma satın alınarak Sebatspor’a destek verildi.",
-    "image": "https://static.daktilo.com/sites/1262/uploads/2026/12/19/large/mhpden-sebatspora-forma-destegi.webp",
-    "keyword": ""
-  },
-  {
-    "id": "TKP_ef996dbd",
-    "title": "Trabzonspor’da Büyük Transfer Operasyonu! Richarlison Bitmek Üzere, Ayrılıklar Kapıda",
-    "source": "Taka Gazetesi",
-    "time": "19/12/2026 20:37",
-    "link": "https://www.takagazete.com.tr/trabzonsporda-buyuk-transfer-operasyonu-richarlison-bitmek-uzere-ayriliklar-kapida",
-    "type": "TKP",
-    "prefix": "🎯",
-    "summary": "Trabzonspor’da ara transfer döneminde önemli değişiklikler bekleniyor. Yağız Sabuncuoğlu, Richarlison transferindeki son durumu ve ayrılık ihtimallerini anlattı.",
-    "image": "https://takagazetecomtr.teimg.com/crop/1280x720/takagazete-com-tr/uploads/2026/12/r-i-c-h-a-l.png",
-    "keyword": "TRABZON"
-  },
-  {
-    "id": "YRL_674b0315",
-    "title": "Trabzonspor’un genç yeteneği Millî Takım’da ağları sarstı!",
-    "source": "Haber61",
-    "time": "19/12/2026 20:37",
-    "link": "https://www.haber61.net/trabzonspor/trabzonspor-un-genc-yetenegi-mill-takim-da-aglari-sarsti/653208",
-    "type": "YRL",
-    "prefix": "🌊",
-    "summary": "Trabzonspor altyapısında forma giyen Emir Sefa Usta, U15 Millî Takımı’nın Özbekistan’ı 6-0 mağlup ettiği karşılaşmada gol sevinci yaşadı.",
-    "image": null,
-    "keyword": ""
   }
 ]
