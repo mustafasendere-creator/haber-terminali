@@ -1,5 +1,65 @@
 [
   {
+    "id": "GND_8f26355c",
+    "title": "Fitch'den Vestel'e iyi haber",
+    "source": "OdaTV",
+    "time": "19/12/2026 03:38",
+    "link": "https://www.odatv.com/ekonomi/fitchden-vestele-iyi-haber-120175973",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Fitch, Eurobond takasının tamamlanmasının ardından Vestel’in uzun vadeli yerel ve yabancı para cinsinden kredi notlarını CCC seviyesine yükseltti.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2025/08/22/vestelin-bilancosu-aciklandi-dev-zarar-soke-etti-t6bb.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_e0756659",
+    "title": "Rapor: İsrailli casus yazılım şirketi Candiru, Android güvenlik açığıyla WeChat kullanıcılarını hedef aldı",
+    "source": "Anadolu Ajansı",
+    "time": "19/12/2026 03:37",
+    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "İsrailli casus yazılım şirketi Candiru'nun, WeChat'in Android uygulamasında, kullanıcının bağlantı adresine veya dosyaya tıklamasına gerek kalmadan çalışan bir güvenlik açığıyla WeChat kullanıcılarını hedef aldığı ortaya çıktı.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "TKP_429e4ffa",
+    "title": "Türkan Şoray’dan Trabzon’a sevgi mesajı: “Yaşasın Trabzon, yaşasın sinema!” - Haber61",
+    "source": "Google Haberler",
+    "time": "19/12/2026 03:37",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFRKanZZRHVyM1ZpRHRQMG92WmZHWHZUd3p0TnJGWWZpMk5fYUM1Nll4VExCTTI1Q04tN3NOYkZzNTVQZWtxX1oyNEZkVjRlVzFmdUZVTmpSV080b1k5ZzFYOVIzWF9MQ3FIaFh0bDVQX3BIZG03QWdGcU9hVTgydnhzUXVmSExmeXRUMVRobVRMd191S2FOTGZpMWZEdDN0RFdfRTFLeDY0cFZFUnc?oc=5",
+    "type": "TKP",
+    "prefix": "🌐 📰",
+    "summary": "Haberin detaylarına ulaşmak için aşağıdaki 'Habere Git' butonunu kullanabilirsiniz.",
+    "image": null,
+    "keyword": "TRABZON"
+  },
+  {
+    "id": "TKP_8f26355c",
+    "title": "Fitch'den Vestel'e iyi haber",
+    "source": "OdaTV",
+    "time": "19/12/2026 03:37",
+    "link": "https://www.odatv.com/ekonomi/fitchden-vestele-iyi-haber-120175973",
+    "type": "TKP",
+    "prefix": "🎯",
+    "summary": "Fitch, Eurobond takasının tamamlanmasının ardından Vestel’in uzun vadeli yerel ve yabancı para cinsinden kredi notlarını CCC seviyesine yükseltti.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2025/08/22/vestelin-bilancosu-aciklandi-dev-zarar-soke-etti-t6bb.jpg",
+    "keyword": "TAKA"
+  },
+  {
+    "id": "SOC_04fa44de",
+    "title": "🗣️ Trabzon’da Altın Taka Heyecanı",
+    "source": "YouTube",
+    "time": "19/12/2026 03:36",
+    "link": "https://www.youtube.com/watch?v=Fv5Kbe07u7k",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 TRABZON | YouTube Video (ID: Fv5Kbe07u7k)",
+    "image": "https://img.youtube.com/vi/Fv5Kbe07u7k/hqdefault.jpg",
+    "keyword": "TRABZON"
+  },
+  {
     "id": "GND_fc0b0412",
     "title": "10 yaşındaki Murat 6 gündür bulunamadı",
     "source": "OdaTV",
@@ -4738,65 +4798,5 @@
     "summary": "📺 TRABZON | YouTube Video (ID: CvZWnOdnKnQ)",
     "image": "https://img.youtube.com/vi/CvZWnOdnKnQ/hqdefault.jpg",
     "keyword": "TRABZON"
-  },
-  {
-    "id": "SOC_302f0edb",
-    "title": "🗣️ Fatih Sultan Mehmed Trabzon’u nasıl aldı?",
-    "source": "YouTube",
-    "time": "18/12/2026 21:56",
-    "link": "https://www.youtube.com/watch?v=9i3V-nmqh1U",
-    "type": "SOC",
-    "prefix": "🔴 ▶️",
-    "summary": "📺 TRABZON | YouTube Video (ID: 9i3V-nmqh1U)",
-    "image": "https://img.youtube.com/vi/9i3V-nmqh1U/hqdefault.jpg",
-    "keyword": "TRABZON"
-  },
-  {
-    "id": "SOC_6d3037ab",
-    "title": "🗣️ 🎡Trabzon'un dev Oyuncakistan'ı yarın açılıyor #trabzon #haber #park #oyun #yaşam",
-    "source": "YouTube",
-    "time": "18/12/2026 21:56",
-    "link": "https://www.youtube.com/watch?v=OvFLAU1Z-Og",
-    "type": "SOC",
-    "prefix": "🔴 ▶️",
-    "summary": "📺 TRABZON | YouTube Video (ID: OvFLAU1Z-Og)",
-    "image": "https://img.youtube.com/vi/OvFLAU1Z-Og/hqdefault.jpg",
-    "keyword": "TRABZON"
-  },
-  {
-    "id": "SOC_6b12586d",
-    "title": "🗣️ Rus Toplarının İsabet Etmediği Türbe | Trabzon Ahi Evren Dede Camii",
-    "source": "YouTube",
-    "time": "18/12/2026 21:56",
-    "link": "https://www.youtube.com/watch?v=NxMrdI94guI",
-    "type": "SOC",
-    "prefix": "🔴 ▶️",
-    "summary": "📺 TRABZON | YouTube Video (ID: NxMrdI94guI)",
-    "image": "https://img.youtube.com/vi/NxMrdI94guI/hqdefault.jpg",
-    "keyword": "TRABZON"
-  },
-  {
-    "id": "SOC_075ad5f4",
-    "title": "🗣️ Bir Trabzon İçin Bunca Zahmet Neden?” Fatih Sultan Mehmed’in Tarihî Cevabı!",
-    "source": "YouTube",
-    "time": "18/12/2026 21:56",
-    "link": "https://www.youtube.com/watch?v=_5ZCPMmwpxc",
-    "type": "SOC",
-    "prefix": "🔴 ▶️",
-    "summary": "📺 TRABZON | YouTube Video (ID: 5ZCPMmwpxc)",
-    "image": "https://img.youtube.com/vi/_5ZCPMmwpxc/hqdefault.jpg",
-    "keyword": "TRABZON"
-  },
-  {
-    "id": "GND_1f12f543",
-    "title": "Yaşar Güler'den S-400 çıkışı: İhtiyaç meselesi",
-    "source": "OdaTV",
-    "time": "18/12/2026 21:39",
-    "link": "https://www.odatv.com/guncel/yasar-gulerden-s-400-cikisi-ihtiyac-meselesi-120175957",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Milli Savunma Bakanı Yaşar Güler, Türkiye’nin Rusya’dan satın aldığı S-400 hava savunma sistemlerini elden çıkarmak istediğini açıkladı. Güler, GATA benzeri askeri sağlık sistemi için çalışma yürütüldüğünü belirtirken bedelli askerlik ücretine ilişkin de dikkat çeken ifadeler kullandı.",
-    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/18/yasar-gulerden-s-400-cikisi-ihtiyac-meselesi-9b9r.jpg",
-    "keyword": ""
   }
 ]
