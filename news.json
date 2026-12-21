@@ -1,5 +1,53 @@
 [
   {
+    "id": "GND_17f3b47a",
+    "title": "İspanya'da elektrikli araç felaketi",
+    "source": "OdaTV",
+    "time": "21/12/2026 03:18",
+    "link": "https://www.odatv.com/guncel/ispanyada-elektrikli-arac-felaketi-120176209",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "İspanya'nın Gijon limanında etkili olan şiddetli fırtınada, Avrupa'daki bayilere dağıtılmak üzere limanda bekletilen yaklaşık 4 bin 400 elektrikli aracın bulunduğu alanda yangın çıktı.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/21/ispanyada-elektrikli-arac-felaketi-q0sz.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_17a149ff",
+    "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi",
+    "source": "Anadolu Ajansı",
+    "time": "21/12/2026 03:17",
+    "link": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulu'nda kabul edildi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "SOC_d4c19934",
+    "title": "🗣️ Türkiye Füze Alanında Dünyada Bir İlki Başardı",
+    "source": "YouTube",
+    "time": "21/12/2026 03:16",
+    "link": "https://www.youtube.com/watch?v=cQcRv22lzn4",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 S:SONDAKIKA | YouTube Video (ID: cQcRv22lzn4)",
+    "image": "https://img.youtube.com/vi/cQcRv22lzn4/hqdefault.jpg",
+    "keyword": "S:SONDAKIKA"
+  },
+  {
+    "id": "SOC_69e8b630",
+    "title": "🗣️ Mustafa Ilıcalı: Güçleri Yetse Her An Hamle Yapmak İsteyecekler!",
+    "source": "YouTube",
+    "time": "21/12/2026 03:16",
+    "link": "https://www.youtube.com/watch?v=yhsuMkzF9t4",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 S:HABER | YouTube Video (ID: yhsuMkzF9t4)",
+    "image": "https://img.youtube.com/vi/yhsuMkzF9t4/hqdefault.jpg",
+    "keyword": "S:HABER"
+  },
+  {
     "id": "GND_6df1856f",
     "title": "Remzi Çayır yeniden Milli Yol Partisi Genel Başkanlığı'na seçildi",
     "source": "OdaTV",
@@ -4748,54 +4796,6 @@
     "type": "GND",
     "prefix": "🔔",
     "summary": "WSJ: Avrupa ülkeleri Rusya'yla paylaşacağı endişesiyle ABD'den istihbarat gizliyor 20.12.2026 Diken Avrupa'daki bazı istihbarat teşkilatlarının Ukrayna'nın düzenleyeceği saldırılarla ilgili bilgileri Rusya'ya ileteceğinden endişelendikleri için ABD'yle paylaşmayı azalttığı öne sürüldü. The post WSJ: Avrupa ülkeleri Rusya'yla paylaşacağı endişesiyle ABD'den istihbarat gizliyor appeared first on #sitelinkat 20.12.2026 .",
-    "image": null,
-    "keyword": ""
-  },
-  {
-    "id": "GND_ac940413",
-    "title": "Çanakkale’de Erdal Eren ve mücadele arkadaşları anıldı",
-    "source": "Evrensel",
-    "time": "20/12/2026 20:58",
-    "link": "https://www.evrensel.net/haber/6014804/canakkale-de-erdal-eren-ve-mucadele-arkadaslari-anildi",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "EMEP Çanakkale İl Örgütünün düzenlediği etkinlikte Erdal Eren ve mücadele arkadaşları anıldı. Etkinlikte gençliğin geleceksizliğine dikkat çekilerek eşit ve özgür bir gelecek için örgütlü mücadele çağrısı yapıldı.",
-    "image": "https://www.evrensel.net/images/1280/upload/dosya/375550.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_b30ef30b",
-    "title": "CHP lideri Kemal Kılıçdaroğlu Diyarbakır'da hangi mesajları verdi?",
-    "source": "BBC Türkçe",
-    "time": "20/12/2026 20:57",
-    "link": "https://www.bbc.com/turkce/articles/c60rrw5wkg22o",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, mutlak butlan kararıyla yeniden döndüğü parti liderliğinde ilk kez Diyarbakır'a gitti. Kılıçdaroğlu ziyarette Yeni Parti'nin İzleme Komisyonu'na üye vermemesini eleştirdi.",
-    "image": null,
-    "keyword": ""
-  },
-  {
-    "id": "YRL_874a57ba",
-    "title": "Saadet Partisi’nden Fon Soruşturmalarına Tepki! Listeler Açıklansın",
-    "source": "Taka Gazetesi",
-    "time": "20/12/2026 20:57",
-    "link": "https://www.takagazete.com.tr/saadet-partisinden-fon-sorusturmalarina-tepki-listeler-aciklansin",
-    "type": "YRL",
-    "prefix": "🌊",
-    "summary": "Saadet Partisi Ortahisar İlçe Başkanı Burak Turhan, fon soruşturmalarına ilişkin şeffaflık çağrısı yaparak ilgili listelerin kamuoyuyla paylaşılmasını istedi.",
-    "image": "https://takagazetecomtr.teimg.com/crop/1280x720/takagazete-com-tr/uploads/2026/12/f7c4c8f5-72f1-4651-8b74-fc204c90beaf.png",
-    "keyword": ""
-  },
-  {
-    "id": "GND_30a39b17",
-    "title": "\"43. Uluslararası İstanbul Kitap Fuarı\" sona erdi",
-    "source": "Anadolu Ajansı",
-    "time": "20/12/2026 20:57",
-    "link": "https://www.aa.com.tr/tr/kultur/43-uluslararasi-istanbul-kitap-fuari-sona-erdi/4165343",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "\"43. Uluslararası İstanbul Kitap Fuarı\", Tüyap Tüm Fuarcılık Yapım AŞ organizasyonunda ve Türkiye Yayıncılar Birliği işbirliğiyle Tüyap Fuar ve Kongre Merkezi'nde düzenlenen etkinliklerin ardından sona erdi.",
     "image": null,
     "keyword": ""
   }
