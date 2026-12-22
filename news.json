@@ -1,5 +1,77 @@
 [
   {
+    "id": "GND_c9ac3b1a",
+    "title": "ABD savaş uçağı Umman Körfezi'nde ticari gemiyi vurdu: CENTCOM'dan İran ablukası açıklaması",
+    "source": "Karar",
+    "time": "23/12/2026 02:45",
+    "link": "https://www.karar.com/dunya-haberleri/abd-savas-ucagi-umman-korfezinde-ticari-gemiyi-vurdu-centcomdan-iran-2092025",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), İran'a yönelik deniz ablukasını ihlal etmeye çalıştığını öne sürdüğü Panama bayraklı bir ticari kargo gemisini Umman Körfezi'nde vurduğunu açıkladı. Hassas mühimmat kullanılan saldırıda gemi etkisiz hale getirilirken mürettebattan ölen ya da yaralanan olmadığı bildirildi.",
+    "image": "https://cdn.karar.com/news/1956029.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_45be6b22",
+    "title": "Meyve kabuklarından beklenmedik performans: Beyaz ekmeği daha sağlıklı yapıyor",
+    "source": "Karar",
+    "time": "23/12/2026 02:45",
+    "link": "https://www.karar.com/saglik-haberleri/meyve-kabuklarindan-beklenmedik-performans-beyaz-ekmegi-daha-saglikli-2092026",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Singapur Ulusal Üniversitesi'nden bilim insanları, normalde çöpe atılan kırmızı ejder meyvesi kabuğundan elde edilen özütle beyaz ekmeğin besin değerini artırmayı başardı. Yeni yöntem, ekmeğin antioksidan oranını yükseltirken nişasta sindirimini yavaşlatarak kan şekeri üzerindeki olumsuz etkiyi azaltıyor.",
+    "image": "https://cdn.karar.com/news/1956007.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_afe111d0",
+    "title": "YÖK Üyeliklerine Seçme Kararı Resmi Gazete'de",
+    "source": "Hürriyet",
+    "time": "23/12/2026 02:45",
+    "link": "https://www.hurriyet.com.tr/gundem/yok-uyeliklerine-secme-karari-resmi-gazetede-43423635",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Yükseköğretim Kurulu (YÖK) Üyeliklerine Seçme Kararı, Resmi Gazete'de yayımlandı.",
+    "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2afe409a08a601f67d5609.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_3d8a6812",
+    "title": "Bursa’nın tarihi caddesinde korkutan yangın",
+    "source": "OdaTV",
+    "time": "23/12/2026 02:45",
+    "link": "https://www.odatv.com/guncel/bursanin-tarihi-caddesinde-korkutan-yangin-120176499",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Bursa’nın Osmangazi ilçesinde tarihi devlet tiyatrosunun yanında bulunan bir köftecide çıkan yangın itfaiye ekiplerinin müdahalesiyle söndürüldü.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/23/bursanin-tarihi-caddesinde-korkutan-yangin-zjsf.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_f297ce83",
+    "title": "Ekonominin yarınına ışık tutan 7 perspektif",
+    "source": "Ekonomim",
+    "time": "23/12/2026 02:45",
+    "link": "https://www.ekonomim.com/ekonomi/ekonominin-yarinina-isik-tutan-7-perspektif-haberi-939242",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde EKONOMİ Gazetesi Genel Koordinatörü Vahap Munyar'ın sorularını yanıtlayan iş dünyası temsilcileri, Türkiye ekonomisinin küresel rekabette karşı karşıya olduğu riskleri ve yeni büyüme fırsatlarını değerlendirdi.",
+    "image": "https://img.ekonomim.com/rcman/Cw150h84q95gc/storage/files/images/2026/12/23/ekonominin-yarinina-isik-tutan-7-perspektif-xig2_cover.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_281256ab",
+    "title": "Zeydi: Ülkenin egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyecek",
+    "source": "TRT Haber",
+    "time": "23/12/2026 02:45",
+    "link": "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Irak Başbakanı Ali ezZeydi, Irakın egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyeceğini ve ülke topraklarının hesaplaşma sahası olarak kullanılmasına izin verilmeyeceğini söyledi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
     "id": "GND_441fdac8",
     "title": "S&P, Nvidia'nın kredi notunu düşürdü",
     "source": "Dünya",
@@ -4726,77 +4798,5 @@
     "summary": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını ve seyrine devam edemediğini bildirdi.",
     "image": null,
     "keyword": ""
-  },
-  {
-    "id": "SOC_8907f083",
-    "title": "🗣️ @solhaberportali.bsky.social",
-    "source": "Bluesky",
-    "time": "23/12/2026 00:05",
-    "link": "https://bsky.app/profile/solhaberportali.bsky.social/post/3n5bxc2l57s2g",
-    "type": "SOC",
-    "prefix": "🔵 🦋",
-    "summary": "🖋️Fatih Yaşlı yazdı Avrupa'nın üzerinde korumacılığın hayaleti: Made in EU ❝ Yeni bir egemenlik mücadelesi ama eski yöntemlere başvuran bir mücadele bu karşımızdaki ve işte Avrupa da ABD’nin izinden giderek bu mücadeleye 'Made in EU' adı altında katılıyor. ❞ haber.sol.org.tr/yazarlar/fat...",
-    "image": null,
-    "keyword": "HABER"
-  },
-  {
-    "id": "SOC_99a15a66",
-    "title": "🗣️ @sondakikamm.bsky.social",
-    "source": "Bluesky",
-    "time": "23/12/2026 00:05",
-    "link": "https://bsky.app/profile/sondakikamm.bsky.social/post/3n5bxca2po72r",
-    "type": "SOC",
-    "prefix": "🔵 🦋",
-    "summary": "📢 GÜNCEL HABER | Silivri’de bir köpeğe şiddet uygulayan şüpheli yakalandı 👇 Haberin perde arkası ve ayrıntılar: 🔗 https://haberlesende.com/2026/12/22/silivride-bir-kopege-siddet-uygulayan-supheli-yakalandi/ #İstanbul #Asayiş #SonDakika #haberlesende",
-    "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:75w7fudfg7hqwpvqmeocpbbq/bafkreicerekoc43fae2psduzym7eauupzf2hyerlen3roanvnfbo4k2hhi",
-    "keyword": "HABER"
-  },
-  {
-    "id": "GND_00ce4648",
-    "title": "Trump Bibi'yi 'sattı': İsrail'de yeni hükümete köstek oluyor",
-    "source": "Diken",
-    "time": "23/12/2026 00:05",
-    "link": "https://www.diken.com.tr/trump-bibiyi-satti-israilde-yeni-hukumete-kostek-oluyor/",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Trump Bibi'yi 'sattı': İsrail'de yeni hükümete köstek oluyor 22.12.2026 Diken Trump Netanyahu'ya yüklendi: ''Görüşmemize köstek olur mu bilmem ama yeni hükümete köstek olduğu kesin.'' The post Trump Bibi'yi 'sattı': İsrail'de yeni hükümete köstek oluyor appeared first on #sitelinkat 22.12.2026 .",
-    "image": null,
-    "keyword": ""
-  },
-  {
-    "id": "SOC_b19c3f8a",
-    "title": "🗣️ @atakumlucfd.bsky.social",
-    "source": "Bluesky",
-    "time": "23/12/2026 00:05",
-    "link": "https://bsky.app/profile/atakumlucfd.bsky.social/post/3n5bxcetts52f",
-    "type": "SOC",
-    "prefix": "🔵 🦋",
-    "summary": "Marketlerde satılan hazır bejgli ürünlerinde hayal kırıklığı Noel sofralarının vazgeçilmezi bejgli, market raflarında uygun fiyatıyla dikkat çekse de yap… https://atakumlu.cfd/dunya/marketlerde-satilan-hazir-bejgli-urunlerinde-hayal-kirikligi.html #haber #turkcehaber Telegram: t.me/atakumlucfd",
-    "image": null,
-    "keyword": "HABER"
-  },
-  {
-    "id": "GND_29186874",
-    "title": "Maradona’nın ölümüne ilişkin davada doktoruna 10 yıl hapis cezası",
-    "source": "Evrensel",
-    "time": "23/12/2026 00:05",
-    "link": "https://www.evrensel.net/haber/6015142/maradona-nin-olumune-iliskin-davada-doktoruna-10-yil-hapis-cezasi",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Diego Armando Maradona’nın ölümüne ilişkin davada özel doktoru Leopoldo Luque, 10 yıl hapis ve 10 yıl meslekten men cezasına çarptırıldı. Mahkeme, diğer beş sağlık çalışanına da çeşitli sürelerde hapis cezası verdi.",
-    "image": "https://www.evrensel.net/images/1280/upload/dosya/347160.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "SOC_345d910f",
-    "title": "🗣️ @atakumlucfd.bsky.social",
-    "source": "Bluesky",
-    "time": "23/12/2026 00:05",
-    "link": "https://bsky.app/profile/atakumlucfd.bsky.social/post/3n5bxcxxts22a",
-    "type": "SOC",
-    "prefix": "🔵 🦋",
-    "summary": "Melania Trump İsmi 2027 Nobel Barış Ödülü Adaylığıyla Gündemde Eski ABD First Lady'si Melania Trump'ın uluslararası insani yardım ve diplomatik çalışma… https://atakumlu.cfd/dunya/melania-trump-ismi-2027-nobel-baris-odulu-adayligiyla-gundemde.html #haber #turkcehaber Telegram: t.me/atakumlucfd",
-    "image": null,
-    "keyword": "HABER"
   }
 ]
