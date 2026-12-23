@@ -1,5 +1,65 @@
 [
   {
+    "id": "GND_fbc533be",
+    "title": "Konya’da feci kaza: Otomobil ağaca çarptı, 4 kişi hayatını kaybetti",
+    "source": "OdaTV",
+    "time": "23/12/2026 03:25",
+    "link": "https://www.odatv.com/guncel/konyada-feci-kaza-otomobil-agaca-carpti-4-kisi-hayatini-kaybetti-120176501",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Konya’da kontrolden çıkan otomobilin yol kenarındaki ağaca çarptığı kazada 4 kişi hayatını kaybetti.",
+    "image": "https://img.odatv.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/23/konyada-feci-kaza-otomobil-agaca-carpti-4-kisi-hayatini-kaybetti-x7nm.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_773784ed",
+    "title": "Trump: Türkiye güçlü bir ülke",
+    "source": "Habertürk",
+    "time": "23/12/2026 03:25",
+    "link": "https://www.haberturk.com/dunya/son-dakika-trump-turkiye-guclu-bir-ulke-3937094",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile ilişkisine ve Türkiye’nin Orta Doğu’daki rolüne ilişkin dikkat çeken açıklamalarda bulundu.",
+    "image": "https://im.haberturk.com/l/2026/12/23/ver1797984938/3937094/jpg/1920x1080",
+    "keyword": ""
+  },
+  {
+    "id": "GND_f179b5e1",
+    "title": "Körfezde gerilim tırmandı: ABD, ticari gemiyi vurdu",
+    "source": "Sözcü",
+    "time": "23/12/2026 03:25",
+    "link": "https://www.sozcu.com.tr/korfezde-gerilim-tirmandi-abd-ticari-gemiyi-vurdu-p392846",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Körfezde gerilim tırmandı: ABD, ticari gemiyi vurdu",
+    "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/korfezjpg-peo_Tr8bm0iDGYAhSf3oYw.jpg",
+    "keyword": ""
+  },
+  {
+    "id": "GND_c3bf0257",
+    "title": "Irak Başbakanı Zeydi: Ülkenin egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyecek",
+    "source": "Anadolu Ajansı",
+    "time": "23/12/2026 03:24",
+    "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek/4167943",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Irak Başbakanı Ali ez-Zeydi, Irak’ın egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyeceğini ve ülke topraklarının hesaplaşma sahası olarak kullanılmasına izin verilmeyeceğini belirtti.",
+    "image": null,
+    "keyword": ""
+  },
+  {
+    "id": "GND_36aff62d",
+    "title": "Yemen'deki Taiz Valiliği: Husiler, Kızılhaç'a ait ilaç yüklü tırların kente girişini engelledi",
+    "source": "Anadolu Ajansı",
+    "time": "23/12/2026 03:24",
+    "link": "https://www.aa.com.tr/tr/dunya/yemendeki-taiz-valiligi-husiler-kizilhaca-ait-ilac-yuklu-tirlarin-kente-girisini-engelledi/4167946",
+    "type": "GND",
+    "prefix": "🔔",
+    "summary": "Yemen'in güneybatısındaki Taiz vilayeti yerel yönetimi, Husilerin Uluslararası Kızılhaç Komitesi (ICRC) tarafından gönderilen tıbbi malzeme yüklü 6 tırın kentteki hastanelere ulaşmasını engellediğini bildirdi.",
+    "image": null,
+    "keyword": ""
+  },
+  {
     "id": "TKP_201dc97e",
     "title": "Trabzon’un Tarihi Mirası Gülbahar Hatun Camii ve Türbesi İçin Restorasyon İhalesi Yapıldı - Günebakış Gazetesi Trabzon",
     "source": "Google Haberler",
@@ -4736,66 +4796,6 @@
     "type": "SOC",
     "prefix": "🔵 🦋",
     "summary": "Gürcistan Parlamentosu Başkanı Papuashvili Sporcuları Ağırladı Gürcistan Parlamentosu Başkanı Shalva Papuashvili, yılın başarılı sporcularının onurland… https://atakumlu.cfd/dunya/gurcistan-parlamentosu-baskani-papuashvili-sporculari-agirladi.html #haber #turkcehaber Telegram: t.me/atakumlucfd",
-    "image": null,
-    "keyword": "HABER"
-  },
-  {
-    "id": "SOC_1cee0d26",
-    "title": "🗣️ @birgun.net",
-    "source": "Bluesky",
-    "time": "23/12/2026 00:05",
-    "link": "https://bsky.app/profile/birgun.net/post/3n5bx4q654s23",
-    "type": "SOC",
-    "prefix": "🔵 🦋",
-    "summary": "YENİ Partili Burhanettin Bulut’tan asgari ücret tepkisi: \"Emekçiye yoksulluk, vatandaşa sefalet, iktidara saltanat\" www.birgun.net/haber/yeni-p...",
-    "image": null,
-    "keyword": "HABER"
-  },
-  {
-    "id": "SOC_625b05d6",
-    "title": "🗣️ @atakumlucfd.bsky.social",
-    "source": "Bluesky",
-    "time": "23/12/2026 00:05",
-    "link": "https://bsky.app/profile/atakumlucfd.bsky.social/post/3n5bx5yjw2y2d",
-    "type": "SOC",
-    "prefix": "🔵 🦋",
-    "summary": "İşletmesinde Gizli Kamera Kurarak Mahremiyeti İhlal Eden Kişiye Ceza Hollanda'da bir snackbar işletmecisi, tuvalet ve duş gibi özel alanlara yerl… https://atakumlu.cfd/dunya/isletmesinde-gizli-kamera-kurarak-mahremiyeti-ihlal-eden-kisiye-ceza.html #haber #turkcehaber Telegram: t.me/atakumlucfd",
-    "image": null,
-    "keyword": "HABER"
-  },
-  {
-    "id": "GND_64fd24a6",
-    "title": "Ordu'da tomruk çekilirken kopan halat işçiye çarptı: 1 ölü",
-    "source": "Haber Global",
-    "time": "23/12/2026 00:05",
-    "link": "https://haberglobal.com/yasam/orduda-tomruk-cekilirken-kopan-halat-isciye-carpti-1-olu-559349",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Ordu'nun Çamaş ilçesinde ormanlık alanda tomruk çekme çalışması sırasında halatın kopması sonucu meydana gelen kazada bir kişi hayatını kaybetti.",
-    "image": "https://i.haberglobal.com/storage/files/images/2026/12/22/orduda-tomruk-cekilirken-kopan-halat-isciye-carpti-1-olu-y2iz.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_3727d07e",
-    "title": "İran'dan Irak’taki saldırıya sert tepki: Güçlü şekilde karşılık verilecek",
-    "source": "Haber Global",
-    "time": "23/12/2026 00:05",
-    "link": "https://haberglobal.com/dunya/irandan-iraktaki-saldiriya-sert-tepki-guclu-sekilde-karsilik-verilecek-559368",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "İran Dışişleri Bakan Yardımcısı Kazım Garibabadi, Irak’ın güneyinde İranlıların da hayatını kaybettiği saldırıya İran’ın güçlü şekilde karşılık vereceğini belirterek Bağdat’ın kınamasını yetersiz buldu. Ayrıca Hürmüz Boğazı’ndaki güzergah anlaşmazlığı ile ABD müzakerelerine değinen Garibabadi, Washington’un diplomasi konusunda net olmadığını ve yükümlülüklerini yerine getirmesi gerektiğini söyledi.",
-    "image": "https://i.haberglobal.com/storage/files/images/2026/12/22/irandan-iraktaki-saldiriya-sert-tepki-guclu-sekilde-karsilik-verilecek-eaqb.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "SOC_ef346ab0",
-    "title": "🗣️ @atakumlucfd.bsky.social",
-    "source": "Bluesky",
-    "time": "23/12/2026 00:05",
-    "link": "https://bsky.app/profile/atakumlucfd.bsky.social/post/3n5bx6nojgq2d",
-    "type": "SOC",
-    "prefix": "🔵 🦋",
-    "summary": "Brezilya tarım ihracatında ABD ile arayı kapatıyor Brezilya, Japonya ile kurduğu stratejik tarım ortaklığı sayesinde küresel gıda pazarında devleşiyor. Ülke, verim… https://atakumlu.cfd/dunya/brezilya-tarim-ihracatinda-abd-ile-arayi-kapatiyor.html #haber #turkcehaber Telegram: t.me/atakumlucfd",
     "image": null,
     "keyword": "HABER"
   }
