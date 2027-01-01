@@ -1,5 +1,41 @@
 [
   {
+    "id": "SOC_2d5ca3fa",
+    "title": "🗣️ @matheusfutebol.bsky.social",
+    "source": "Bluesky",
+    "time": "02/01/2027 00:13",
+    "link": "https://bsky.app/profile/matheusfutebol.bsky.social/post/3n634ggiefc22",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "🚨 O Trabzonspor concluiu a contratação de Richarlison, que estava no Tottenham. 🐦🇧🇷",
+    "image": null,
+    "keyword": "TRABZONSPOR"
+  },
+  {
+    "id": "SOC_d0429cc3",
+    "title": "🗣️ @salihhaberajansi.bsky.social",
+    "source": "Bluesky",
+    "time": "02/01/2027 00:12",
+    "link": "https://bsky.app/profile/salihhaberajansi.bsky.social/post/3n6344zucmbhz",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "Rize'nin Ayder Yaylası beyaza büründü #YerelHaberler #Trabzon #Rize",
+    "image": null,
+    "keyword": "TRABZON"
+  },
+  {
+    "id": "SOC_0109c9e8",
+    "title": "🗣️ @salihhaberajansi.bsky.social",
+    "source": "Bluesky",
+    "time": "02/01/2027 00:12",
+    "link": "https://bsky.app/profile/salihhaberajansi.bsky.social/post/3n634cfnh2kk2",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "Trabzon’da yollar için kesenin ağzı açıldı! İşte yatırımın bilançosu #YerelHaberler #Trabzon #yollar",
+    "image": null,
+    "keyword": "TRABZON"
+  },
+  {
     "id": "GND_59843043",
     "title": "Antalya 27. Asliye Ceza Mahkemesi İlan",
     "source": "Yeniçağ",
@@ -4762,41 +4798,5 @@
     "summary": "Trabzonspor’un İngiltere Premier Lig ekiplerinden Tottenham Hotspur’dan kadrosuna kattığı dünyaca ünlü futbolcu Richarlison, bordo-mavili camiada büyük heyecan oluşturdu. Eşi ve çocuğuyla birlikte Trabzon’a gelen Brezilyalı yıldız, havalimanında taraftarların yoğun sevgi gösterileriyle karşılandı.",
     "image": "https://takagazetecomtr.teimg.com/crop/1280x720/takagazete-com-tr/uploads/2027/01/trabzonda-ilk-ne-hissetti.png",
     "keyword": "TRABZON"
-  },
-  {
-    "id": "GND_cbed2a7f",
-    "title": "BAE, yeni yıla binlerce havai fişekle girdi",
-    "source": "Haberler.com",
-    "time": "01/01/2027 22:28",
-    "link": "https://www.haberler.com/haberler/bae-yeni-yila-binlerce-havai-fisekle-girdi-20583705-haberi/",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Birleşik Arap Emirlikleri yeni yıla coşkulu bir şekilde girdi. Ülkede 70 dakika süren havai fişek gösterisi düzenlendi. Büyüleyici anlar kaydedilirken, binlerce havai fişek patlatıldı.",
-    "image": "https://foto.haberler.com/haber/2027/01/01/bae-yeni-yila-binlerce-havai-fisekle-girdi_8999ff06c2_amp.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "TKP_453aab43",
-    "title": "Abdullah Avcı'nın Acı Günü! Trabzonspor'dan Başsağlığı Mesajı",
-    "source": "Günebakış",
-    "time": "01/01/2027 22:28",
-    "link": "https://www.gunebakis.com.tr/abdullah-avcinin-aci-gunu-trabzonspordan-bassagligi-mesaji/29438248",
-    "type": "TKP",
-    "prefix": "🎯",
-    "summary": "Trabzonspor, eski teknik direktörü Abdullah Avcı'nın babası Muhsin Avcı'nın hayatını kaybetmesi nedeniyle başsağlığı mesajı yayımladı.",
-    "image": "https://static.daktilo.com/sites/1262/uploads/2027/01/01/abdullah-avcinin-aci-gunu.webp",
-    "keyword": "TRABZONSPOR"
-  },
-  {
-    "id": "GND_ac6d6d07",
-    "title": "Kolombiya'da ACSN'ye hava saldırısında yaklaşık 29 kişi etkisiz hale getirildi",
-    "source": "Haberler.com",
-    "time": "01/01/2027 22:28",
-    "link": "https://www.haberler.com/guncel/kolombiya-da-acsn-ye-hava-saldirisinda-yaklasik-29-20583707-haberi/",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Kolombiya Cumhurbaşkanı, La Guajira'da ACSN'ye yönelik hava saldırısında ilk belirlemelere göre yaklaşık 29 kişinin etkisiz hale getirildiğini açıkladı. De la Espriella, Magdalena ve La Guajira'da Troncal del Caribe otoyolu ile turistik güzergahlarda güvenliğin artırılmasını istedi.",
-    "image": null,
-    "keyword": ""
   }
 ]
