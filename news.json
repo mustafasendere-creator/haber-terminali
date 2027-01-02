@@ -1,5 +1,29 @@
 [
   {
+    "id": "SOC_536767c1",
+    "title": "🗣️ @anonturk.bsky.social",
+    "source": "Bluesky",
+    "time": "02/01/2027 15:37",
+    "link": "https://bsky.app/profile/anonturk.bsky.social/post/3n64oqeyycn2u",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "🇹🇷 Trabzonspor'dan Nwaiwu'ya 40 milyon euro teklifi var #Türkiye #Haber #Gündem #Trabzonspor #Nwaiwu #BirGün #Güncel",
+    "image": null,
+    "keyword": "TRABZONSPOR"
+  },
+  {
+    "id": "SOC_9938a5fa",
+    "title": "🗣️ @skorjet.bsky.social",
+    "source": "Bluesky",
+    "time": "02/01/2027 15:37",
+    "link": "https://bsky.app/profile/skorjet.bsky.social/post/3n64osri2vy2h",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "İddia: Trabzonspor, Brighton'ın orta sahası Yasin Ayari için son hamleye hazırlanıyor Forvet hattını Richarlison ile güçlendiren Trabzonspor'un gözü orta sahada. Fanatik'in haberine göre bordo-mavililer, Brighton forması giyen Yasin Ayari için son bir... https://plux.tr/s5jiaz",
+    "image": null,
+    "keyword": "TRABZONSPOR"
+  },
+  {
     "id": "GND_0ad7904e",
     "title": "Süper Kupa yarı final maçlarının hakemleri belli oldu",
     "source": "Yeniçağ",
@@ -4774,29 +4798,5 @@
     "summary": "Seyit Aslan, ABD ve İsrail'in İran'a gerçekleştirdiği saldırılara ilişkin bir basın açıklaması yayımlayarak, saldırılara tepki gösterdi ve tüm bölgede barış ile halklara özgürlük için mücadele çağrısı yaptı.",
     "image": "https://cdn.dokuz8haber.net/resize/width=1200,quality=75,format=jpeg/uploads/2025/03/seyit-aslan-emep.jpg",
     "keyword": ""
-  },
-  {
-    "id": "GND_3235d412",
-    "title": "Tanrıkulu: Yeni yılın bir özgürlük ve adalet yılı olmasını dilerim",
-    "source": "Dokuz8 Haber",
-    "time": "02/01/2027 14:47",
-    "link": "https://dokuz8haber.net/tanrikulu-yeni-yilin-bir-ozgurluk-ve-adalet-yili-olmasini-dilerim",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Sezgin Tanrıkulu, Silivri Cezaevi önünde yaptığı açıklamada, \"Osman Kavala, haksız ve hukuksuz biçimde, tamamen düşman ceza hukuku anlayışıyla cezaevinde tutuluyor. Yeni yılın bir özgürlük ve adalet yılı olmasını diliyorum\" dedi.",
-    "image": "https://cdn.dokuz8haber.net/resize/width=1200,quality=75,format=jpeg/uploads/2022/12/sezgin-tanrikulu-1.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "TKP_7e9873a4",
-    "title": "Süper Kupa yarı final maçlarının hakemleri belli oldu",
-    "source": "Dünya",
-    "time": "02/01/2027 14:47",
-    "link": "https://www.dunya.com/spor/super-kupa-yari-final-maclarinin-hakemleri-belli-oldu-haberi-852922",
-    "type": "TKP",
-    "prefix": "🎯",
-    "summary": "Turkcell Süper Kupa yarı finalinde Galatasaray-Konyaspor karşılaşmasını Ozan Ergün, Trabzonspor-Fenerbahçe mücadelesini ise Oğuzhan Çakır yönetecek.",
-    "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/01/12/hakem-8k9x_cover.jpg",
-    "keyword": "TRABZONSPOR"
   }
 ]
