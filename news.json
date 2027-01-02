@@ -1,5 +1,53 @@
 [
   {
+    "id": "SOC_f42c8d5e",
+    "title": "🗣️ @medyahaber.com",
+    "source": "Bluesky",
+    "time": "02/01/2027 18:58",
+    "link": "https://bsky.app/profile/medyahaber.com/post/3n652e2j7gk26",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "Süper Kupa'da Yarı Final Maçların Hakemleri Açıklandı",
+    "image": null,
+    "keyword": "GÜNDEM"
+  },
+  {
+    "id": "SOC_024fac1a",
+    "title": "🗣️ @evrensel.net",
+    "source": "Bluesky",
+    "time": "02/01/2027 18:58",
+    "link": "https://bsky.app/profile/evrensel.net/post/3n652gwcraa2a",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "Trabzonspor, gerçekleştirilen imza töreninde Richarlison ile 1 yılı opsiyonlu 3,5 yıllık sözleşme imzaladı https://www.evrensel...",
+    "image": null,
+    "keyword": "TRABZONSPOR"
+  },
+  {
+    "id": "SOC_75d2d79c",
+    "title": "🗣️ 8 Numaraya Bomba İsim ! Sıcak Gelişme ! Flaş Ayrılık kararı!",
+    "source": "YouTube",
+    "time": "02/01/2027 18:58",
+    "link": "https://www.youtube.com/watch?v=QLBtj464uc8",
+    "type": "SOC",
+    "prefix": "🔴 ▶️",
+    "summary": "📺 Hakan Yoloğlu | TRABZONSPOR (20 sa. önce)",
+    "image": "https://img.youtube.com/vi/QLBtj464uc8/hqdefault.jpg",
+    "keyword": "TRABZONSPOR"
+  },
+  {
+    "id": "SOC_67765b2c",
+    "title": "🗣️ @sondakikamm.bsky.social",
+    "source": "Bluesky",
+    "time": "02/01/2027 18:57",
+    "link": "https://bsky.app/profile/sondakikamm.bsky.social/post/3n652sk2sin2p",
+    "type": "SOC",
+    "prefix": "🔵 🦋",
+    "summary": "⚽ SPOR HABERİ | Trabzonspor Brezilyalı Yıldız Richarlison ile 3,5... 🔍 Detaylı analiz ve resmi açıklamalar: 🔗 https://haberlesende.com/2027/01/02/trabzonspor-brezilyali-yildiz-richarlison-ile-35-yillik-sozlesme-imzaladi/ #Haber #Trabzon #Trabzonspor #TS",
+    "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:75w7fudfg7hqwpvqmeocpbbq/bafkreicerekoc43fae2psduzym7eauupzf2hyerlen3roanvnfbo4k2hhi",
+    "keyword": "TRABZON"
+  },
+  {
     "id": "GND_9d0467d5",
     "title": "Bahçeli’den ABD ve İsrail’e sert mesaj: Öfkeyle kalkan zararla oturur",
     "source": "Yeniçağ",
@@ -4750,53 +4798,5 @@
     "summary": "Son dakika...İran Devrim Muhafızları, Basra Körfezi ve Umman Denizi'ndeki iskelelerde bulunan petrol tankerlerini \"bir saat içerisinde bulundukları yerlerden uzaklaşmaları\" konusunda uyarmıştı",
     "image": "https://i20.haber7.net/resize/1280x720/haber/haber7/bigmanset/2027/53/son_dakika_korfez_icin_bir_saat_sure_vermisti_arakci_bogazi_kapattik_1798900919_5042.jpg",
     "keyword": ""
-  },
-  {
-    "id": "GND_61b14477",
-    "title": "Ömer Çelik'ten ABD ve İsrail'in İran Saldırılarına Tepki: 'Diplomasi Dışında Çözüm Yok'",
-    "source": "Gerçek Gündem",
-    "time": "02/01/2027 17:48",
-    "link": "https://www.gercekgundem.com/guncel/omer-celikten-abd-ve-israilin-iran-saldirilarina-tepki-diplomasi-disinda-cozum-yok-586092",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, ABD ve İsrail'in İran'a yönelik saldırılarının ateşkes ve barış çabalarına zarar verdiğini belirterek diplomasi çağrısı yaptı. Çelik, \"Gelinen noktadan geri dönülmesi ve diplomasi masası dışında çözüm olmadığının görülmesi gerekir\" ifadelerini kullandı.",
-    "image": "https://img.gercekgundem.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/28/omer-celik-konusuyor-mykda-hangi-kararlar-alindi-ufth.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_6a975bee",
-    "title": "İletişim Başkanı Duran'dan Kritik Açıklama: Taraflara Müzakere Çağrısı",
-    "source": "Gerçek Gündem",
-    "time": "02/01/2027 17:48",
-    "link": "https://www.gercekgundem.com/guncel/iletisim-baskani-durandan-kritik-aciklama-taraflara-muzakere-cagrisi-586093",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın bölge ülkelerine misillemelerine ilişkin açıklama yaptı. Çatışmaların genişlemesinden endişe duyduklarını belirten Duran, taraflara saldırıları durdurma ve müzakere masasına dönme çağrısında bulundu.",
-    "image": "https://img.gercekgundem.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/02/2-iletisim-baskani-durandan-orta-dogu-icin-diplomasi-mesaji-turkiye-destege-hazir-wro1.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "GND_f6f203db",
-    "title": "Trump'tan Flaş İran Açıklaması: 'Kalıcı Şekilde Yok Etmeyi Amaçladık, Çok Kolay Oldu'",
-    "source": "Gerçek Gündem",
-    "time": "02/01/2027 17:48",
-    "link": "https://www.gercekgundem.com/dunya/trumptan-flas-iran-aciklamasi-kalici-sekilde-yok-etmeyi-amacladik-cok-kolay-oldu-586094",
-    "type": "GND",
-    "prefix": "🔔",
-    "summary": "ABD Başkanı Trump, İran'a yönelik saldırıya dair konuşuyor.",
-    "image": "https://img.gercekgundem.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/02/disisleri-bakanligindan-abd-ve-israilin-iran-saldirilarina-tepki-ateskes-cagrisi-ikss.jpg",
-    "keyword": ""
-  },
-  {
-    "id": "TKP_3b33e036",
-    "title": "Trabzonspor'dan o iddialara yalanlama!",
-    "source": "TrabzonX",
-    "time": "02/01/2027 17:48",
-    "link": "https://www.trabzonx.com/trabzonspordan-o-iddialara-yalanlama/40908",
-    "type": "TKP",
-    "prefix": "🎯",
-    "summary": "Trabzonspor Kulübü, son günlerde sosyal medyada dolaşıma giren transfer iddialarını yazılı açıklamayla yalanladı. Bordo-mavili yönetim, gündeme getirilen futbolcuların hiçbiriyle temas kurulmadığını vurguladı. Kulüpten yapılan duyuruda, ara transfer dönemine ilişkin planlamanın Başkan Ertuğrul Doğan öncülüğünde yönetim kurulu, teknik heyet ve scout ekibinin koordinasyonuyla sürdüğü belirtildi. Açıklamanın tamamında şu ifadelere yer verildi: “Son günlerde sosyal medyada kulübümüzün transfer gündemine ilişkin yer alan haber ve iddialar gerçeği yansıtmamaktadır. Kulübümüz, söz konusu haber ve iddialarda adı geçen futbolcuların hiçbiriyle herhangi bir transfer görüşmesi gerçekleştirmemiştir. Başkanımız Ertuğrul Doğan’ın önderliğinde yönetim kurulumuz, teknik direktörümüz ve scout ekibimiz ara transfer dönemine yönelik çalışmalarını titizlikle sürdürmektedir. Taraftarlarımızdan ve kamuoyundan bu tür asılsız haber ve iddialara itibar etmemelerini, transfer süreciyle ilgili yalnızca kulübümüzün resmî açıklamalarını dikkate almalarını rica ederiz.”",
-    "image": null,
-    "keyword": "TRABZONSPOR"
   }
 ]
